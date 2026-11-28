@@ -1,25 +1,9 @@
 {
- "fecha": "2026-11-27",
+ "fecha": "2026-11-28",
  "nuevos": [],
  "cambios": [],
  "eliminados": [],
  "proximos_14_dias": [
-  {
-   "id": "fgcv-cto-absoluto-cv",
-   "fecha": "2026-11-27",
-   "nombre": "XXX Campeonato Absoluto de la Comunitat Valenciana",
-   "club": "Font del Llop",
-   "provincia": "Alicante",
-   "tipo": "Federación"
-  },
-  {
-   "id": "golfcv-2778",
-   "fecha": "2026-11-27",
-   "nombre": "Jugadores No LV Cto Absoluto de la CV",
-   "club": "Font del Llop",
-   "provincia": "Alicante",
-   "tipo": "Federación"
-  },
   {
    "id": "fgcv-clubes-sin-campo",
    "fecha": "2026-11-28",
@@ -219,6 +203,54 @@
    "club": "Mediterráneo Golf",
    "provincia": "Castellón",
    "tipo": "Circuito"
+  },
+  {
+   "id": "tornegolf-9992",
+   "fecha": "2026-12-12",
+   "nombre": "PRO-AM - 125 Aniversario CAMARA ORIHUELA - XIII Memorial Benéfico ANTONIO PEDRERA SOLER",
+   "club": "Villamartín",
+   "provincia": "Alicante",
+   "tipo": "Club"
+  },
+  {
+   "id": "tornegolf-10127",
+   "fecha": "2026-12-12",
+   "nombre": "XII Torneo de Navidad EGE",
+   "club": "Escuela de Golf de Elche",
+   "provincia": "Alicante",
+   "tipo": "Club"
+  },
+  {
+   "id": "tornegolf-10096",
+   "fecha": "2026-12-12",
+   "nombre": "Final VII Circuito La Finca Resort",
+   "club": "Finca Algorfa",
+   "provincia": "Alicante",
+   "tipo": "Circuito"
+  },
+  {
+   "id": "tornegolf-9994",
+   "fecha": "2026-12-12",
+   "nombre": "Torneo Navidad",
+   "club": "Real Montealegre",
+   "provincia": "Valencia",
+   "tipo": "Club"
+  },
+  {
+   "id": "tornegolf-10009",
+   "fecha": "2026-12-12",
+   "nombre": "Torneo Noveles",
+   "club": "El Bosque",
+   "provincia": "Valencia",
+   "tipo": "Club"
+  },
+  {
+   "id": "olivanova-navidad",
+   "fecha": "2026-12-12",
+   "nombre": "Torneo de Navidad Oliva Nova",
+   "club": "Oliva Nova",
+   "provincia": "Valencia",
+   "tipo": "Club"
   }
  ],
  "inscripciones_cierran": [],

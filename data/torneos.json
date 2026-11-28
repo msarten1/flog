@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-27",
+ "actualizado": "2026-11-28",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -85,20 +85,6 @@
    "anadido": "2026-11-08"
   },
   {
-   "id": "golfcv-2778",
-   "fecha": "2026-11-27",
-   "nombre": "Jugadores No LV Cto Absoluto de la CV",
-   "club": "Font del Llop",
-   "provincia": "Alicante",
-   "tipo": "Federación",
-   "precio": "140 €",
-   "estado_inscripcion": "abierta",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-27-noviembre-2026-jugadores-no-lv-cto-absoluto-d-club-de-golf-font-del-llop--9257",
-   "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2778",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-23"
-  },
-  {
    "id": "fgcv-cto-absoluto-cv",
    "fecha": "2026-11-27",
    "fecha_fin": "2026-11-29",
@@ -111,7 +97,6 @@
    "precio": "100 €",
    "estado_inscripcion": "cerrada",
    "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2719",
-   "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2719",
    "fuente": "golfcv",
    "anadido": "2026-11-08"
   },
