@@ -1,73 +1,9 @@
 {
- "fecha": "2026-11-28",
+ "fecha": "2026-11-29",
  "nuevos": [],
  "cambios": [],
  "eliminados": [],
  "proximos_14_dias": [
-  {
-   "id": "fgcv-clubes-sin-campo",
-   "fecha": "2026-11-28",
-   "nombre": "Campeonato Clubes Sin Campo CV",
-   "club": "Meliá Villaitana Golf",
-   "provincia": "Alicante",
-   "tipo": "Federación"
-  },
-  {
-   "id": "circuito-mediterraneo-28nov",
-   "fecha": "2026-11-28",
-   "nombre": "Circuito Mediterraneo Golf",
-   "club": "Mediterráneo Golf",
-   "provincia": "Castellón",
-   "tipo": "Circuito"
-  },
-  {
-   "id": "tornegolf-9987",
-   "fecha": "2026-11-28",
-   "nombre": "Copa de Otoño 2026",
-   "club": "Altea Club de Golf",
-   "provincia": "Alicante",
-   "tipo": "Club"
-  },
-  {
-   "id": "locos-golf-galiana",
-   "fecha": "2026-11-28",
-   "nombre": "Circuito Locos por el Golf",
-   "club": "La Galiana Golf",
-   "provincia": "Valencia",
-   "tipo": "Circuito"
-  },
-  {
-   "id": "manises-virgen-loreto",
-   "fecha": "2026-11-28",
-   "nombre": "Torneo Virgen del Loreto",
-   "club": "RCG Manises",
-   "provincia": "Valencia",
-   "tipo": "Club"
-  },
-  {
-   "id": "lamarquesa-my-lawyer-v",
-   "fecha": "2026-11-28",
-   "nombre": "V My Lawyer in Spain",
-   "club": "La Marquesa",
-   "provincia": "Alicante",
-   "tipo": "Club"
-  },
-  {
-   "id": "tornegolf-10394",
-   "fecha": "2026-11-28",
-   "nombre": "Fuera de Limites Vistabella",
-   "club": "Vistabella Golf",
-   "provincia": "Alicante",
-   "tipo": "Circuito"
-  },
-  {
-   "id": "lasella-aniversario-xxxvi",
-   "fecha": "2026-11-28",
-   "nombre": "Torneo XXXVI Aniversario La Sella Golf",
-   "club": "La Sella Golf",
-   "provincia": "Alicante",
-   "tipo": "Club"
-  },
   {
    "id": "bonalba-texas-scramble",
    "fecha": "2026-11-29",
@@ -249,6 +185,14 @@
    "fecha": "2026-12-12",
    "nombre": "Torneo de Navidad Oliva Nova",
    "club": "Oliva Nova",
+   "provincia": "Valencia",
+   "tipo": "Club"
+  },
+  {
+   "id": "tornegolf-10017",
+   "fecha": "2026-12-13",
+   "nombre": "VIII Damas Marfil Heritage",
+   "club": "El Bosque",
    "provincia": "Valencia",
    "tipo": "Club"
   }

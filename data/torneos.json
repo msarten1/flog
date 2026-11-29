@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28",
+ "actualizado": "2026-11-29",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -25,36 +25,6 @@
   }
  ],
  "torneos": [
-  {
-   "id": "fgcv-senior-caixapopular-4",
-   "fecha": "2026-11-14",
-   "nombre": "Circuito Senior CV Caixa Popular 4/4",
-   "club": "Bonalba",
-   "provincia": "Alicante",
-   "tipo": "Federación",
-   "modalidad": "Individual · Stroke Play",
-   "inscripcion": "Inscripción del 7 oct al 9 nov · Senior",
-   "precio": "40 €",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2715",
-   "fuente": "golfcv",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "fgcv-copa-golf-adaptado",
-   "fecha": "2026-11-14",
-   "nombre": "Copa de Golf Adaptado de la CV (aplaza 3 Oct)",
-   "club": "Foressos Golf",
-   "provincia": "Valencia",
-   "tipo": "Federación",
-   "modalidad": "Copa Canadá · Stroke Play",
-   "inscripcion": "Inscripción del 7 sep al 28 sep",
-   "precio": "40 €",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2692",
-   "fuente": "golfcv",
-   "anadido": "2026-11-08"
-  },
   {
    "id": "fgcv-liguilla-femenina-10",
    "fecha": "2026-11-17",
@@ -111,63 +81,7 @@
    "inscripcion": "Inscripción del 27 oct al 23 nov",
    "estado_inscripcion": "cerrada",
    "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2720",
-   "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2720",
    "fuente": "golfcv",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "tornegolf-9987",
-   "fecha": "2026-11-28",
-   "nombre": "Copa de Otoño 2026",
-   "club": "Altea Club de Golf",
-   "provincia": "Alicante",
-   "tipo": "Club",
-   "modalidad": "Individual Stableford",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-28-noviembre-2026-copa-de-otono-2026-altea-club-de-golf--9987",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6af8435dd4037456f9533ff2/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-16"
-  },
-  {
-   "id": "tornegolf-10394",
-   "fecha": "2026-11-28",
-   "nombre": "Fuera de Limites Vistabella",
-   "club": "Vistabella Golf",
-   "provincia": "Alicante",
-   "tipo": "Circuito",
-   "modalidad": "Individual Stableford",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-28-noviembre-2026-fuera-de-limites-vistabella-vistabella-vistabella--10394",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6b058217bee0208975d532ea/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-25"
-  },
-  {
-   "id": "lasella-aniversario-xxxvi",
-   "fecha": "2026-11-28",
-   "nombre": "Torneo XXXVI Aniversario La Sella Golf",
-   "club": "La Sella Golf",
-   "provincia": "Alicante",
-   "tipo": "Club",
-   "modalidad": "Individual Stableford",
-   "inscripcion": "Socios 20 € / visitantes 80 €. Inscripción en info@lasellagolf.com hasta 24 h antes",
-   "enlace": "https://lasellagolf.com/en/competiciones/torneo-xxxvi-aniversario-la-sella-golf",
-   "fuente": "legacy",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "lamarquesa-my-lawyer-v",
-   "fecha": "2026-11-28",
-   "nombre": "V My Lawyer in Spain",
-   "club": "La Marquesa",
-   "provincia": "Alicante",
-   "tipo": "Club",
-   "modalidad": "Individual Stableford",
-   "estado_inscripcion": "abierta",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-28-noviembre-2026-v-my-lawyer-in-spain-la-marquesa--9492",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6adf0390b0e08ac0156a8cc8/summary",
-   "fuente": "tornegolf",
    "anadido": "2026-11-08"
   },
   {
@@ -177,37 +91,9 @@
    "club": "Mediterráneo Golf",
    "provincia": "Castellón",
    "tipo": "Circuito",
-   "estado_inscripcion": "cerrada",
    "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
    "enlace_inscripcion": "https://open.imaster.golf/es/ccmediterraneo/torneos/",
    "fuente": "mediterraneo",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "locos-golf-galiana",
-   "fecha": "2026-11-28",
-   "nombre": "Circuito Locos por el Golf",
-   "club": "La Galiana Golf",
-   "provincia": "Valencia",
-   "tipo": "Circuito",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-valencia-28-noviembre-2026-circuito-locos-por-el-golf-la-galiana-golf--1121",
-   "enlace_inscripcion": "https://radargolf.es/event/circuito-locos-por-el-golf-en-la-galiana-golf-valencia/",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "manises-virgen-loreto",
-   "fecha": "2026-11-28",
-   "nombre": "Torneo Virgen del Loreto",
-   "club": "RCG Manises",
-   "provincia": "Valencia",
-   "tipo": "Club",
-   "modalidad": "Individual Stableford",
-   "estado_inscripcion": "abierta",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-valencia-28-noviembre-2026-torneo-virgen-del-loreto-rcg-manises-aa--9380",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6974da92920bf1ea8d60a995/summary",
-   "fuente": "tornegolf",
    "anadido": "2026-11-08"
   },
   {
