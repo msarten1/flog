@@ -1,25 +1,9 @@
 {
- "fecha": "2026-11-29",
+ "fecha": "2026-11-30",
  "nuevos": [],
  "cambios": [],
  "eliminados": [],
  "proximos_14_dias": [
-  {
-   "id": "bonalba-texas-scramble",
-   "fecha": "2026-11-29",
-   "nombre": "Texas Scramble Champion Of Champions -105840",
-   "club": "Bonalba",
-   "provincia": "Alicante",
-   "tipo": "Club"
-  },
-  {
-   "id": "tornegolf-10123",
-   "fecha": "2026-11-29",
-   "nombre": "Torneo Iniciación - 5ªcategoría",
-   "club": "Panorámica Golf",
-   "provincia": "Castellón",
-   "tipo": "Club"
-  },
   {
    "id": "fgcv-liguilla-senior-vlccs-9",
    "fecha": "2026-12-01",
@@ -197,6 +181,16 @@
    "tipo": "Club"
   }
  ],
- "inscripciones_cierran": [],
+ "inscripciones_cierran": [
+  {
+   "id": "fgcv-final-liguilla-senior",
+   "fecha": "2026-12-15",
+   "nombre": "Final Liguilla Masculina Senior 2026",
+   "club": "Oliva Nova",
+   "provincia": "Valencia",
+   "tipo": "Federación",
+   "cierre": "2026-12-10"
+  }
+ ],
  "revisar": []
 }

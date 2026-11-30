@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -83,46 +83,6 @@
    "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2720",
    "fuente": "golfcv",
    "anadido": "2026-11-08"
-  },
-  {
-   "id": "circuito-mediterraneo-28nov",
-   "fecha": "2026-11-28",
-   "nombre": "Circuito Mediterraneo Golf",
-   "club": "Mediterráneo Golf",
-   "provincia": "Castellón",
-   "tipo": "Circuito",
-   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
-   "enlace_inscripcion": "https://open.imaster.golf/es/ccmediterraneo/torneos/",
-   "fuente": "mediterraneo",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "bonalba-texas-scramble",
-   "fecha": "2026-11-29",
-   "nombre": "Texas Scramble Champion Of Champions -105840",
-   "club": "Bonalba",
-   "provincia": "Alicante",
-   "tipo": "Club",
-   "modalidad": "Scramble Stroke Play",
-   "estado_inscripcion": "abierta",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-29-noviembre-2026-texas-scramble-champion-of-cha-bonalba--9623",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/69b045e4d9295ef7aae544f1/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "tornegolf-10123",
-   "fecha": "2026-11-29",
-   "nombre": "Torneo Iniciación - 5ªcategoría",
-   "club": "Panorámica Golf",
-   "provincia": "Castellón",
-   "tipo": "Club",
-   "modalidad": "Individual Stableford",
-   "estado_inscripcion": "abierta",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-castellon-29-noviembre-2026-torneo-iniciacion-5categori-panoramica-panoramica-club--10123",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6afc6bd208e5186b37a43721/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-18"
   },
   {
    "id": "fgcv-liguilla-senior-vlccs-9",
