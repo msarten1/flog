@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-03",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -96,7 +96,6 @@
    "precio": "40 €",
    "estado_inscripcion": "cerrada",
    "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2776",
-   "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2776",
    "fuente": "golfcv",
    "anadido": "2026-11-08"
   },

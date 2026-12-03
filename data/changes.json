@@ -1,17 +1,9 @@
 {
- "fecha": "2026-12-02",
+ "fecha": "2026-12-03",
  "nuevos": [],
  "cambios": [],
  "eliminados": [],
  "proximos_14_dias": [
-  {
-   "id": "fgcv-liguilla-interclubs-fem-4",
-   "fecha": "2026-12-02",
-   "nombre": "Rec IV Liguilla Interclubs Femenina 4/9",
-   "club": "Meliá Villaitana Golf",
-   "provincia": "Alicante",
-   "tipo": "Federación"
-  },
   {
    "id": "lasella-benefico-ligas",
    "fecha": "2026-12-05",
@@ -179,6 +171,22 @@
    "club": "Oliva Nova",
    "provincia": "Valencia",
    "tipo": "Federación"
+  },
+  {
+   "id": "locos-golf-final",
+   "fecha": "2026-12-17",
+   "nombre": "Final Circuito Locos por el Golf",
+   "club": "El Bosque",
+   "provincia": "Valencia",
+   "tipo": "Circuito"
+  },
+  {
+   "id": "tornegolf-10225",
+   "fecha": "2026-12-17",
+   "nombre": "Torneo LPG",
+   "club": "El Bosque",
+   "provincia": "Valencia",
+   "tipo": "Club"
   }
  ],
  "inscripciones_cierran": [
