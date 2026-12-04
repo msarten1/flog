@@ -1,6 +1,765 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-04",
+   "nuevos": [
+    {
+     "id": "golfcv-2781",
+     "fecha": "2027-01-09",
+     "nombre": "Pvace 3 Bai - 9 Hoyos",
+     "club": "Meliá Villaitana Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2783",
+     "fecha": "2027-01-10",
+     "nombre": "Pvace 4 Bai - 9 Hoyos",
+     "club": "Meliá Villaitana Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2786",
+     "fecha": "2027-01-23",
+     "nombre": "Puntuable de Pitch Putt CV 1/5",
+     "club": "Las Rejas Benidorm Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2785",
+     "fecha": "2027-01-23",
+     "nombre": "Bienvenida Senior Dia 1",
+     "club": "El Saler",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2787",
+     "fecha": "2027-01-24",
+     "nombre": "Bienvenida Senior Exceso Dia 23",
+     "club": "El Saler",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2788",
+     "fecha": "2027-01-29",
+     "nombre": "Jugadores No LV Campeonato de Alicante (WAGR)",
+     "club": "Meliá Villaitana Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2790",
+     "fecha": "2027-01-30",
+     "nombre": "Circuito 9 Hoyos Executive (1/5)",
+     "club": "Golf Ifach",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2791",
+     "fecha": "2027-01-30",
+     "nombre": "Circuito de 5 Cat (1/5)",
+     "club": "Golf Ifach",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2794",
+     "fecha": "2027-02-13",
+     "nombre": "Puntuable Pitch and Putt de la CV 2/5",
+     "club": "Escuela de Golf de Elche",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2797",
+     "fecha": "2027-02-20",
+     "nombre": "Pvace 5 Bai y 7c 9 Hoyos",
+     "club": "Mediterráneo Golf",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2799",
+     "fecha": "2027-02-21",
+     "nombre": "Pvace 6 Bai y 8c 9 Hoyos",
+     "club": "Mediterráneo Golf",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2800",
+     "fecha": "2027-02-23",
+     "nombre": "Liguilla Senior Masculina Zona ALC 1DIV 1/9 2DIV 1/7",
+     "club": "Font del Llop",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2801",
+     "fecha": "2027-02-26",
+     "nombre": "Jugadores No LV - XVI Cto de Castellon (WAGR)",
+     "club": "Panorámica Golf",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2804",
+     "fecha": "2027-03-03",
+     "nombre": "Liguilla Senior Masculina Zona ALC 3DIV 1/5",
+     "club": "Font del Llop",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2803",
+     "fecha": "2027-03-03",
+     "nombre": "V Liguilla Interclubs Femenina 2",
+     "club": "El Saler",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2805",
+     "fecha": "2027-03-06",
+     "nombre": "Circuito Xiquets 1",
+     "club": "RCG Manises",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2806",
+     "fecha": "2027-03-06",
+     "nombre": "IV Open Senior Masculino CV",
+     "club": "Mediterráneo Golf",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2808",
+     "fecha": "2027-03-14",
+     "nombre": "Circuito Masculino y Femenino CV 1/4",
+     "club": "Alicante Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2809",
+     "fecha": "2027-03-14",
+     "nombre": "Puntuable de Pitch Putt CV 3/5",
+     "club": "Masía de las Estrellas",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2811",
+     "fecha": "2027-03-31",
+     "nombre": "Pvace Bai 7 - 9 Hoyos",
+     "club": "Escorpión",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2812",
+     "fecha": "2027-03-31",
+     "nombre": "Pvace Baic (7bai y 9c)",
+     "club": "Escorpión",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2814",
+     "fecha": "2027-04-01",
+     "nombre": "Pvace Baic (8bai y 10c)",
+     "club": "Escorpión",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2813",
+     "fecha": "2027-04-01",
+     "nombre": "Pvace Bai 8 - 9 Hoyos",
+     "club": "Escorpión",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2815",
+     "fecha": "2027-04-03",
+     "nombre": "Copa Levante - Memorial Fco. Gil 1/6",
+     "club": "El Plantío",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2816",
+     "fecha": "2027-04-04",
+     "nombre": "Circuito Senior CV Caixa Popular",
+     "club": "El Bosque",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2817",
+     "fecha": "2027-04-06",
+     "nombre": "Liguilla Senior Masculina Zona VLC/CS 1DIV 2DIV 1/9",
+     "club": "El Saler",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2818",
+     "fecha": "2027-04-11",
+     "nombre": "Puntuable de Pitch Putt CV 4/5",
+     "club": "Escorpión",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2820",
+     "fecha": "2027-04-17",
+     "nombre": "Circuito de 5 Cat (3/5)",
+     "club": "RCG Manises",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2819",
+     "fecha": "2027-04-17",
+     "nombre": "Circuito 9 Hoyos Executive (3/5)",
+     "club": "RCG Manises",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2821",
+     "fecha": "2027-04-17",
+     "nombre": "Circuito Xiquets 2",
+     "club": "Mediterráneo Golf",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2823",
+     "fecha": "2027-04-20",
+     "nombre": "Liguilla Senior Masculina Zona VLC/CS 1DIV 2DIV 2/9",
+     "club": "Foressos Golf",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2824",
+     "fecha": "2027-04-21",
+     "nombre": "V Liguilla Interclubs Femenina 1",
+     "club": "El Plantío",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2825",
+     "fecha": "2027-04-25",
+     "nombre": "Circuito Masculino y Femenino 2/4",
+     "club": "El Saler",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2826",
+     "fecha": "2027-05-04",
+     "nombre": "Liguilla Senior Masculina Zona ALC 3DIV 2/5",
+     "club": "Bonalba",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2827",
+     "fecha": "2027-05-06",
+     "nombre": "Liguilla Senior Masculina Zona ALC 1DIV 3/9 2DIV 3/7",
+     "club": "Bonalba",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2828",
+     "fecha": "2027-05-08",
+     "nombre": "Copa Levante - Memorial Fco. Gil 2/6",
+     "club": "Bonalba",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2831",
+     "fecha": "2027-05-09",
+     "nombre": "Circuito de 5 Cat (4/5)",
+     "club": "Costa de Azahar",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2830",
+     "fecha": "2027-05-09",
+     "nombre": "Circuito 9 Hoyos Executive (4/5)",
+     "club": "Costa de Azahar",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2833",
+     "fecha": "2027-05-11",
+     "nombre": "Liguilla Senior Masculina Zona VLC/CS 1DIV",
+     "club": "Costa de Azahar",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2834",
+     "fecha": "2027-05-12",
+     "nombre": "Liguilla Senior Masculina Zona VLC/CS 2DIV",
+     "club": "Costa de Azahar",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2835",
+     "fecha": "2027-05-13",
+     "nombre": "V Liguilla Interclubs Femenina 3",
+     "club": "Bonalba",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2838",
+     "fecha": "2027-05-15",
+     "nombre": "Circuito Senior CV Caixa Popular",
+     "club": "Font del Llop",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2837",
+     "fecha": "2027-05-15",
+     "nombre": "13 Aniversario Escuela de Golf Elche",
+     "club": "Escuela de Golf de Elche",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2840",
+     "fecha": "2027-05-23",
+     "nombre": "Circuito Masculino y Femenino CV 3/4",
+     "club": "Vistabella Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2842",
+     "fecha": "2027-05-25",
+     "nombre": "Liguilla Senior Masculina Zona ALC 1DIV 2/9 2DIV 2/7",
+     "club": "Vistabella Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2844",
+     "fecha": "2027-05-29",
+     "nombre": "Pvace 9 Bai - 9 Hoyos",
+     "club": "Costa de Azahar",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2846",
+     "fecha": "2027-05-30",
+     "nombre": "Pvace 10 Bai - 9 Hoyos",
+     "club": "Costa de Azahar",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2847",
+     "fecha": "2027-06-02",
+     "nombre": "Liguilla Senior Masculina Zona ALC 1DIV 4/9 2DIV 4/7",
+     "club": "Meliá Villaitana Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2848",
+     "fecha": "2027-06-05",
+     "nombre": "Copa Levante - Memorial Fco. Gil 3/6",
+     "club": "Panorámica Golf",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2849",
+     "fecha": "2027-06-12",
+     "nombre": "Circuito Xiquets 3",
+     "club": "Costa de Azahar",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2850",
+     "fecha": "2027-06-12",
+     "nombre": "Cto Senior y Mid Amateur de la CV",
+     "club": "Panorámica Golf",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2851",
+     "fecha": "2027-06-15",
+     "nombre": "Liguilla Senior Masculina Zona ALC 1DIV 5/9 3DIV 3/5",
+     "club": "Alenda Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2852",
+     "fecha": "2027-06-17",
+     "nombre": "Liguilla Senior Masculina Zona VLC/CS 1DIV 2DIV 4/9",
+     "club": "Oliva Nova",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2853",
+     "fecha": "2027-06-18",
+     "nombre": "V Liguilla Interclubs Femenina 4",
+     "club": "Club de Golf Jávea",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2855",
+     "fecha": "2027-06-27",
+     "nombre": "Circuito Senior CV Caixa Popular",
+     "club": "El Saler",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2856",
+     "fecha": "2027-06-29",
+     "nombre": "Liguilla Senior Masculina Zona ALC 1DIV 6/9 2DIV 5/7",
+     "club": "La Finca Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2857",
+     "fecha": "2027-07-01",
+     "nombre": "V Liguilla Interclubs Femenina 5",
+     "club": "Foressos Golf",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2858",
+     "fecha": "2027-07-02",
+     "nombre": "XXVI Interclubes Masculino",
+     "club": "El Bosque",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2859",
+     "fecha": "2027-07-03",
+     "nombre": "Circuito Xiquets 4",
+     "club": "El Plantío",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2860",
+     "fecha": "2027-07-09",
+     "nombre": "Copa Comunidad Valenciana (WAGR)",
+     "club": "Escorpión",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2863",
+     "fecha": "2027-07-11",
+     "nombre": "Circuito de Hoyos Executive (5/5)",
+     "club": "Altea Club de Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2864",
+     "fecha": "2027-07-12",
+     "nombre": "Levante Cup Norte - Sur 2027",
+     "club": "Vistabella Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2865",
+     "fecha": "2027-07-17",
+     "nombre": "Copa Levante - Memorial Fco. Gil 4/6",
+     "club": "Villamartín",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2866",
+     "fecha": "2027-07-20",
+     "nombre": "V Liguilla Interclubs Femenina 6",
+     "club": "Escorpión",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2867",
+     "fecha": "2027-07-24",
+     "nombre": "Puntuable de Pitch Putt CV 2/5",
+     "club": "El Plantío",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2868",
+     "fecha": "2027-07-25",
+     "nombre": "Circuito Xiquets 5",
+     "club": "El Saler",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2869",
+     "fecha": "2027-07-29",
+     "nombre": "XIII Copa Match Play CV (WAGR) Jugadores No LV",
+     "club": "Alenda Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2871",
+     "fecha": "2027-08-28",
+     "nombre": "VI Cto. Match Play Pitch & Putt CV",
+     "club": "Escuela de Golf de Elche",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2872",
+     "fecha": "2027-09-01",
+     "nombre": "Liguilla Senior Masculina Zona ALC 1DIV 7/9 3DIV 4/5",
+     "club": "Las Ramblas Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2874",
+     "fecha": "2027-09-04",
+     "nombre": "Copa Levante - Memorial Fco. Gil 5/6",
+     "club": "Las Ramblas Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2873",
+     "fecha": "2027-09-04",
+     "nombre": "Copa de Golf Adaptado de la CV",
+     "club": "El Saler",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2878",
+     "fecha": "2027-09-07",
+     "nombre": "Liguilla Senior Masculina Zona VLC/CS 1DIV 2DIV 5/9",
+     "club": "Escorpión",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2879",
+     "fecha": "2027-09-09",
+     "nombre": "V Liguilla Interclubs Femenina 7",
+     "club": "Costa de Azahar",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2880",
+     "fecha": "2027-09-11",
+     "nombre": "Circuito Xiquets 6",
+     "club": "Altea Club de Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2882",
+     "fecha": "2027-09-12",
+     "nombre": "Cto de la CV 2-3-4 Categoria Mf",
+     "club": "El Saler",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2884",
+     "fecha": "2027-09-23",
+     "nombre": "Liguilla Senior Masculina Zona ALC 1DIV 8/9 2DIV 6/7",
+     "club": "Alicante Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2886",
+     "fecha": "2027-09-25",
+     "nombre": "Circuito 9 Hoyos Executive Final Autonomica",
+     "club": "Meliá Villaitana Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2885",
+     "fecha": "2027-09-25",
+     "nombre": "Copa Levante - Memorial Fco. Gil 6/6",
+     "club": "Mediterráneo Golf",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2888",
+     "fecha": "2027-10-05",
+     "nombre": "V Liguilla Interclubs Femenina 8",
+     "club": "RCG Manises",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2889",
+     "fecha": "2027-10-16",
+     "nombre": "Circuito Masculino y Femenino CV 4/4",
+     "club": "Foressos Golf",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2890",
+     "fecha": "2027-10-20",
+     "nombre": "Liguilla Senior Masculina Zona ALC 3DIV",
+     "club": "El Plantío",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2891",
+     "fecha": "2027-10-23",
+     "nombre": "Cto Dobles Indistinto de la CV",
+     "club": "El Plantío",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2892",
+     "fecha": "2027-10-26",
+     "nombre": "Liguilla Senior Masculina Zona VLC/CS 1DIV 7/9",
+     "club": "RCG Manises",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2893",
+     "fecha": "2027-10-27",
+     "nombre": "Liguilla Senior Masculina Zona VLC/CS 2DIV 7/9",
+     "club": "RCG Manises",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2895",
+     "fecha": "2027-10-29",
+     "nombre": "Jugadores No LV Cto Absoluto de la CV (abierta)",
+     "club": "Mediterráneo Golf",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2896",
+     "fecha": "2027-11-02",
+     "nombre": "Liguilla Senior Masculina Zona ALC 1DIV 9/9 2DIV 7/7",
+     "club": "El Plantío",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2897",
+     "fecha": "2027-11-06",
+     "nombre": "Final Circuito Xiquets FGCV",
+     "club": "Escuela de Golf de Elche",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2898",
+     "fecha": "2027-11-07",
+     "nombre": "Circuito Senior CV Caixa Popular",
+     "club": "Mediterráneo Golf",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2899",
+     "fecha": "2027-11-11",
+     "nombre": "Liguilla Senior Masculina Zona VLC/CS 1DIV 2DIV 8/9",
+     "club": "Panorámica Golf",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2900",
+     "fecha": "2027-11-16",
+     "nombre": "V Liguilla Interclubs Femenina 9",
+     "club": "Mediterráneo Golf",
+     "provincia": "Castellón",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2901",
+     "fecha": "2027-11-20",
+     "nombre": "Copa Levante - Memorial Fco. Gil (final)",
+     "club": "El Saler",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2905",
+     "fecha": "2027-11-27",
+     "nombre": "Campeonato Clubes Sin Campo CV",
+     "club": "La Marquesa",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2906",
+     "fecha": "2027-11-30",
+     "nombre": "Liguilla Senior Masculina Zona VLC/CS 1DIV 2DIV 9/9",
+     "club": "El Bosque",
+     "provincia": "Valencia",
+     "tipo": "Federación"
+    },
+    {
+     "id": "golfcv-2907",
+     "fecha": "2027-12-01",
+     "nombre": "V Liguilla Interclubs Femenina 10",
+     "club": "Meliá Villaitana Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    }
+   ],
+   "cambios": [],
+   "eliminados": []
+  },
+  {
    "fecha": "2026-12-03",
    "nuevos": [],
    "cambios": [],
@@ -238,39 +997,6 @@
     }
    ],
    "cambios": [],
-   "eliminados": []
-  },
-  {
-   "fecha": "2026-11-19",
-   "nuevos": [
-    {
-     "id": "mediterraneo-20261220-torneo-navidad",
-     "fecha": "2026-12-20",
-     "nombre": "Torneo Navidad",
-     "club": "Mediterráneo Golf",
-     "provincia": "Castellón",
-     "tipo": "Club"
-    },
-    {
-     "id": "tornegolf-10132",
-     "fecha": "2026-11-19",
-     "nombre": "Green Jackets",
-     "club": "Font del Llop",
-     "provincia": "Alicante",
-     "tipo": "Club"
-    }
-   ],
-   "cambios": [
-    {
-     "id": "mediterraneo-navidad",
-     "fecha": "2026-12-11",
-     "nombre": "Mediterraneo Winter Series WAGR",
-     "club": "Mediterráneo Golf",
-     "provincia": "Castellón",
-     "tipo": "Circuito",
-     "cambio": "Cambio de fecha (antes 20 dic)"
-    }
-   ],
    "eliminados": []
   }
  ],
