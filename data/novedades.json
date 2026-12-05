@@ -1,6 +1,21 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-05",
+   "nuevos": [
+    {
+     "id": "golfcv-2909",
+     "fecha": "2027-12-14",
+     "nombre": "Final Liguilla Masculina Senior 2027",
+     "club": "Bonalba",
+     "provincia": "Alicante",
+     "tipo": "Federación"
+    }
+   ],
+   "cambios": [],
+   "eliminados": []
+  },
+  {
    "fecha": "2026-12-04",
    "nuevos": [
     {
@@ -982,21 +997,6 @@
      "cambio": "Inscripción abierta"
     }
    ],
-   "eliminados": []
-  },
-  {
-   "fecha": "2026-11-20",
-   "nuevos": [
-    {
-     "id": "tornegolf-10175",
-     "fecha": "2026-11-20",
-     "nombre": "Wilkinson Yellow Plate 20/11",
-     "club": "Font del Llop",
-     "provincia": "Alicante",
-     "tipo": "Club"
-    }
-   ],
-   "cambios": [],
    "eliminados": []
   }
  ],

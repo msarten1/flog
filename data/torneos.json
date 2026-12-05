@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -1857,6 +1857,19 @@
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2907",
    "fuente": "tornegolf",
    "anadido": "2026-12-04"
+  },
+  {
+   "id": "golfcv-2909",
+   "fecha": "2027-12-14",
+   "nombre": "Final Liguilla Masculina Senior 2027",
+   "club": "Bonalba",
+   "provincia": "Alicante",
+   "tipo": "Federación",
+   "estado_inscripcion": "cerrada",
+   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-14-diciembre-2027-final-liguilla-masculina-senio-bonalba-golf-resort--10604",
+   "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2909",
+   "fuente": "tornegolf",
+   "anadido": "2026-12-05"
   }
  ]
 }
