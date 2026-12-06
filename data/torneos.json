@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-06",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -25,20 +25,6 @@
   }
  ],
  "torneos": [
-  {
-   "id": "fgcv-copa-levante-final",
-   "fecha": "2026-11-21",
-   "nombre": "Copa Levante - Memorial Fco. Gil (final)",
-   "club": "Meliá Villaitana Golf",
-   "provincia": "Alicante",
-   "tipo": "Federación",
-   "modalidad": "Copa Canadá · Stroke Play",
-   "inscripcion": "Inscripción del 6 oct al 16 nov",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2718",
-   "fuente": "golfcv",
-   "anadido": "2026-11-08"
-  },
   {
    "id": "fgcv-cto-absoluto-cv",
    "fecha": "2026-11-27",
@@ -98,58 +84,6 @@
    "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2776",
    "fuente": "golfcv",
    "anadido": "2026-11-08"
-  },
-  {
-   "id": "tornegolf-10124",
-   "fecha": "2026-12-05",
-   "nombre": "17º Torneo Solidario de Navidad Rotary Club",
-   "club": "La Marquesa",
-   "provincia": "Alicante",
-   "tipo": "Club",
-   "modalidad": "Individual Stableford",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-05-diciembre-2026-17-torneo-solidario-de-navida-la-marquesa--10124",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6afc364e698e8624fb46dcdf/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-18"
-  },
-  {
-   "id": "lascolinas-trophy-v",
-   "fecha": "2026-12-05",
-   "nombre": "Las Colinas Trophy",
-   "club": "Las Colinas Golf & Country Club",
-   "provincia": "Alicante",
-   "tipo": "Club",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-05-diciembre-2026-las-colinas-trophy-las-colinas-golf--3238",
-   "enlace_inscripcion": "https://radargolf.es/event/las-colinas-trophy-en-las-colinas-golf-alicante/",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "lasella-benefico-ligas",
-   "fecha": "2026-12-05",
-   "nombre": "Torneo Benéfico Fundación Ligas Golf",
-   "club": "La Sella Golf",
-   "provincia": "Alicante",
-   "tipo": "Club",
-   "modalidad": "Individual Stableford",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-05-diciembre-2026-torneo-benefico-fundacion-liga-la-sella-golf--7834",
-   "enlace_inscripcion": "https://radargolf.es/event/torneo-benefico-fundacion-ligas-golf-en-la-sella-golf-alicante/",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "tornegolf-9728",
-   "fecha": "2026-12-05",
-   "nombre": "Torneo OM Individual",
-   "club": "Panorámica Golf",
-   "provincia": "Castellón",
-   "tipo": "Club",
-   "modalidad": "Individual Stableford",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-castellon-05-diciembre-2026-torneo-om-individual-panoramica-panoramica-club--9728",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6aa978c8d2cbd360ca912b01/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-16"
   },
   {
    "id": "villamartin-christmas-scramble",

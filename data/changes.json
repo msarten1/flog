@@ -1,50 +1,9 @@
 {
- "fecha": "2026-12-05",
- "nuevos": [
-  {
-   "id": "golfcv-2909",
-   "fecha": "2027-12-14",
-   "nombre": "Final Liguilla Masculina Senior 2027",
-   "club": "Bonalba",
-   "provincia": "Alicante",
-   "tipo": "Federación"
-  }
- ],
+ "fecha": "2026-12-06",
+ "nuevos": [],
  "cambios": [],
  "eliminados": [],
  "proximos_14_dias": [
-  {
-   "id": "lasella-benefico-ligas",
-   "fecha": "2026-12-05",
-   "nombre": "Torneo Benéfico Fundación Ligas Golf",
-   "club": "La Sella Golf",
-   "provincia": "Alicante",
-   "tipo": "Club"
-  },
-  {
-   "id": "lascolinas-trophy-v",
-   "fecha": "2026-12-05",
-   "nombre": "Las Colinas Trophy",
-   "club": "Las Colinas Golf & Country Club",
-   "provincia": "Alicante",
-   "tipo": "Club"
-  },
-  {
-   "id": "tornegolf-10124",
-   "fecha": "2026-12-05",
-   "nombre": "17º Torneo Solidario de Navidad Rotary Club",
-   "club": "La Marquesa",
-   "provincia": "Alicante",
-   "tipo": "Club"
-  },
-  {
-   "id": "tornegolf-9728",
-   "fecha": "2026-12-05",
-   "nombre": "Torneo OM Individual",
-   "club": "Panorámica Golf",
-   "provincia": "Castellón",
-   "tipo": "Club"
-  },
   {
    "id": "villamartin-christmas-scramble",
    "fecha": "2026-12-06",
@@ -243,6 +202,30 @@
    "nombre": "Torneo de Navidad La Sella",
    "club": "La Sella Golf",
    "provincia": "Alicante",
+   "tipo": "Club"
+  },
+  {
+   "id": "golfcv-2706",
+   "fecha": "2026-12-20",
+   "nombre": "Circuito Masculino y Femenino CV 4/4",
+   "club": "El Saler",
+   "provincia": "Valencia",
+   "tipo": "Federación"
+  },
+  {
+   "id": "mediterraneo-20261220-torneo-navidad",
+   "fecha": "2026-12-20",
+   "nombre": "Torneo Navidad",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Club"
+  },
+  {
+   "id": "tornegolf-10284",
+   "fecha": "2026-12-20",
+   "nombre": "Pro-am Felices Fiestas 2026",
+   "club": "RCG Manises",
+   "provincia": "Valencia",
    "tipo": "Club"
   }
  ],
