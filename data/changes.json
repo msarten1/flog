@@ -1,49 +1,9 @@
 {
- "fecha": "2026-12-06",
+ "fecha": "2026-12-07",
  "nuevos": [],
  "cambios": [],
  "eliminados": [],
  "proximos_14_dias": [
-  {
-   "id": "villamartin-christmas-scramble",
-   "fecha": "2026-12-06",
-   "nombre": "Christmas Scramble",
-   "club": "Villamartín",
-   "provincia": "Alicante",
-   "tipo": "Club"
-  },
-  {
-   "id": "tornegolf-9740",
-   "fecha": "2026-12-06",
-   "nombre": "Las Colinas Trophy - V Edición",
-   "club": "Las Colinas Golf & Country Club",
-   "provincia": "Alicante",
-   "tipo": "Club"
-  },
-  {
-   "id": "vistabella-navidad",
-   "fecha": "2026-12-06",
-   "nombre": "Torneo Navidad Vistabella Golf",
-   "club": "Vistabella Golf",
-   "provincia": "Alicante",
-   "tipo": "Club"
-  },
-  {
-   "id": "alicantegolf-fuera-limites",
-   "fecha": "2026-12-06",
-   "nombre": "Circuito Fuera de Límites Polo Swing",
-   "club": "Alicante Golf",
-   "provincia": "Alicante",
-   "tipo": "Circuito"
-  },
-  {
-   "id": "fgcv-cto-5cat-masc",
-   "fecha": "2026-12-06",
-   "nombre": "Cto 5ª Cat Masculino",
-   "club": "El Saler",
-   "provincia": "Valencia",
-   "tipo": "Federación"
-  },
   {
    "id": "locos-golf-foressos",
    "fecha": "2026-12-08",

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -83,72 +83,6 @@
    "estado_inscripcion": "cerrada",
    "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2776",
    "fuente": "golfcv",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "villamartin-christmas-scramble",
-   "fecha": "2026-12-06",
-   "nombre": "Christmas Scramble",
-   "club": "Villamartín",
-   "provincia": "Alicante",
-   "tipo": "Club",
-   "modalidad": "Scramble Stableford",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-06-diciembre-2026-christmas-scramble-villamartin-villamartin--9737",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6ad5ed5546735c80a09ed3fb/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "alicantegolf-fuera-limites",
-   "fecha": "2026-12-06",
-   "nombre": "Circuito Fuera de Límites Polo Swing",
-   "club": "Alicante Golf",
-   "provincia": "Alicante",
-   "tipo": "Circuito",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-06-diciembre-2026-circuito-fuera-de-limites-polo-alicante-golf--1075",
-   "enlace_inscripcion": "https://radargolf.es/event/circuito-fuera-de-limites-polo-swing-en-alicante-golf-alicante/",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "tornegolf-9740",
-   "fecha": "2026-12-06",
-   "nombre": "Las Colinas Trophy - V Edición",
-   "club": "Las Colinas Golf & Country Club",
-   "provincia": "Alicante",
-   "tipo": "Club",
-   "modalidad": "Individual Stableford",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-06-diciembre-2026-las-colinas-trophy-v-edicion-las-colinas-golf-country-club--9740",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6a07272bbefa498256213862/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-16"
-  },
-  {
-   "id": "vistabella-navidad",
-   "fecha": "2026-12-06",
-   "nombre": "Torneo Navidad Vistabella Golf",
-   "club": "Vistabella Golf",
-   "provincia": "Alicante",
-   "tipo": "Club",
-   "modalidad": "Fourball Stableford",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-06-diciembre-2026-torneo-navidad-vistabella-golf-vistabella-vistabella--9738",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6aeb59b03539d98a46ec6c0a/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "fgcv-cto-5cat-masc",
-   "fecha": "2026-12-06",
-   "nombre": "Cto 5ª Cat Masculino",
-   "club": "El Saler",
-   "provincia": "Valencia",
-   "tipo": "Federación",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-valencia-06-diciembre-2026-cto-5-cat-masculino-campo-de-golf-parador-el-saler--9660",
-   "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2779",
-   "fuente": "tornegolf",
    "anadido": "2026-11-08"
   },
   {
