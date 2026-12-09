@@ -1,17 +1,9 @@
 {
- "fecha": "2026-12-08",
+ "fecha": "2026-12-09",
  "nuevos": [],
  "cambios": [],
  "eliminados": [],
  "proximos_14_dias": [
-  {
-   "id": "locos-golf-foressos",
-   "fecha": "2026-12-08",
-   "nombre": "Circuito Locos por el Golf",
-   "club": "Foressos Golf",
-   "provincia": "Valencia",
-   "tipo": "Circuito"
-  },
   {
    "id": "tornegolf-9777",
    "fecha": "2026-12-09",

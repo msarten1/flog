@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -83,19 +83,6 @@
    "estado_inscripcion": "cerrada",
    "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2776",
    "fuente": "golfcv",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "locos-golf-foressos",
-   "fecha": "2026-12-08",
-   "nombre": "Circuito Locos por el Golf",
-   "club": "Foressos Golf",
-   "provincia": "Valencia",
-   "tipo": "Circuito",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-valencia-08-diciembre-2026-circuito-locos-por-el-golf-foressos-golf--1122",
-   "enlace_inscripcion": "https://radargolf.es/event/circuito-locos-por-el-golf-en-foressos-golf-valencia-4/",
-   "fuente": "tornegolf",
    "anadido": "2026-11-08"
   },
   {
