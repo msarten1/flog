@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -98,19 +98,6 @@
    "enlace": "https://www.aesgolf.com/aesgolfcalendario/Documentos/14C25341/PRUEBAS%20IMPORTANTES%20CAB%202026.pdf",
    "fuente": "legacy",
    "anadido": "2026-11-08"
-  },
-  {
-   "id": "tornegolf-9777",
-   "fecha": "2026-12-09",
-   "nombre": "Matchplay Interclubes AESGOLF Damas de la C. Valenciana",
-   "club": "Oliva Nova",
-   "provincia": "Valencia",
-   "tipo": "Club",
-   "modalidad": "Fourball Match Play",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-valencia-09-diciembre-2026-matchplay-interclubes-aesgolf-oliva-nova-oliva-nova--9777",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6aed923aec94b7c14e95eca5/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-16"
   },
   {
    "id": "mediterraneo-navidad",

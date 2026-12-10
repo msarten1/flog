@@ -1,25 +1,9 @@
 {
- "fecha": "2026-12-09",
+ "fecha": "2026-12-10",
  "nuevos": [],
  "cambios": [],
  "eliminados": [],
  "proximos_14_dias": [
-  {
-   "id": "tornegolf-9777",
-   "fecha": "2026-12-09",
-   "nombre": "Matchplay Interclubes AESGOLF Damas de la C. Valenciana",
-   "club": "Oliva Nova",
-   "provincia": "Valencia",
-   "tipo": "Club"
-  },
-  {
-   "id": "aesgolf-naranja-oro",
-   "fecha": "2026-12-09",
-   "nombre": "Gran Premio Naranja de Oro AESGOLF",
-   "club": "Escorpión",
-   "provincia": "Valencia",
-   "tipo": "Circuito"
-  },
   {
    "id": "mediterraneo-navidad",
    "fecha": "2026-12-11",
