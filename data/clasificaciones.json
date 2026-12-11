@@ -5,6 +5,42 @@
   "motivo": "Prueba del circuito amateur Mediterráneo, abierto a jugadores amateurs.",
   "modelo": "gpt-4.1-mini"
  },
+ "mediterraneo-20270220-pvace-5-bai-y-7c": {
+  "incluir": true,
+  "tipo": "Circuito",
+  "motivo": "Pertenece al circuito Mediterráneo, circuito amateur abierto a jugadores con licencia.",
+  "modelo": "gpt-4.1-mini"
+ },
+ "mediterraneo-20270221-pvace-6-bai-y-8c": {
+  "incluir": true,
+  "tipo": "Circuito",
+  "motivo": "Pertenece al circuito Mediterráneo, circuito amateur abierto a jugadores con licencia.",
+  "modelo": "gpt-4.1-mini"
+ },
+ "mediterraneo-20270424-locos-por-el-golf": {
+  "incluir": true,
+  "tipo": "Circuito",
+  "motivo": "Prueba del circuito amateur Locos por el Golf, abierto a jugadores con licencia.",
+  "modelo": "gpt-4.1-mini"
+ },
+ "mediterraneo-20270928-liguilla-senior-masculina-de-l": {
+  "incluir": false,
+  "tipo": "Club",
+  "motivo": "Liguilla senior, competición interna o de categoría senior, excluida según criterios.",
+  "modelo": "gpt-4.1-mini"
+ },
+ "mediterraneo-20271016-invitational": {
+  "incluir": true,
+  "tipo": "Club",
+  "motivo": "Torneo abierto de club con nombre propio (Invitational), se incluye.",
+  "modelo": "gpt-4.1-mini"
+ },
+ "mediterraneo-20271116-v-liguilla-interclubs-femenina": {
+  "incluir": false,
+  "tipo": "Club",
+  "motivo": "Liguilla interclubs femenina, competición interna o de categoría senior/femenina, excluida según criterios.",
+  "modelo": "gpt-4.1-mini"
+ },
  "tornegolf-10017": {
   "incluir": true,
   "tipo": "Club",

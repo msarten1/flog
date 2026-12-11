@@ -1,7 +1,170 @@
 {
- "fecha": "2026-12-10",
- "nuevos": [],
- "cambios": [],
+ "fecha": "2026-12-11",
+ "nuevos": [
+  {
+   "id": "mediterraneo-20270213-circuito-mediterraneo-golf",
+   "fecha": "2027-02-13",
+   "nombre": "Circuito Mediterraneo Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito"
+  },
+  {
+   "id": "mediterraneo-20270319-swedish-camp-tournament",
+   "fecha": "2027-03-19",
+   "nombre": "Swedish Camp Tournament",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Club"
+  },
+  {
+   "id": "mediterraneo-20270403-circuito-acgcv",
+   "fecha": "2027-04-03",
+   "nombre": "Circuito Acgcv",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito"
+  },
+  {
+   "id": "mediterraneo-20270410-circuito-mediterraneo-golf",
+   "fecha": "2027-04-10",
+   "nombre": "Circuito Mediterraneo Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito"
+  },
+  {
+   "id": "mediterraneo-20270424-locos-por-el-golf",
+   "fecha": "2027-04-24",
+   "nombre": "Locos por el Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito"
+  },
+  {
+   "id": "mediterraneo-20270501-xxiii-torneo-cava-de-tirreni",
+   "fecha": "2027-05-01",
+   "nombre": "XXIII Torneo Cava de Tirreni",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Club"
+  },
+  {
+   "id": "mediterraneo-20270612-circuito-mediterraneo-golf",
+   "fecha": "2027-06-12",
+   "nombre": "Circuito Mediterraneo Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito"
+  },
+  {
+   "id": "mediterraneo-20270625-mediterraneo-golf-championship",
+   "fecha": "2027-06-25",
+   "nombre": "Mediterraneo Golf Championship WAGR 2027",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Club"
+  },
+  {
+   "id": "mediterraneo-20270710-circuito-mediterraneo-golf",
+   "fecha": "2027-07-10",
+   "nombre": "Circuito Mediterraneo Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito"
+  },
+  {
+   "id": "mediterraneo-20270731-circuito-mediterraneo-golf",
+   "fecha": "2027-07-31",
+   "nombre": "Circuito Mediterraneo Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito"
+  },
+  {
+   "id": "mediterraneo-20270814-circuito-summum-golf",
+   "fecha": "2027-08-14",
+   "nombre": "Circuito Summum Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito"
+  },
+  {
+   "id": "mediterraneo-20270821-circuito-mahou-san-miguel",
+   "fecha": "2027-08-21",
+   "nombre": "Circuito Mahou San Miguel",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito"
+  },
+  {
+   "id": "mediterraneo-20270918-circuito-mediterraneo-golf",
+   "fecha": "2027-09-18",
+   "nombre": "Circuito Mediterraneo Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito"
+  },
+  {
+   "id": "mediterraneo-20271009-circuito-mediterraneo-golf",
+   "fecha": "2027-10-09",
+   "nombre": "Circuito Mediterraneo Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito"
+  },
+  {
+   "id": "mediterraneo-20271016-invitational",
+   "fecha": "2027-10-16",
+   "nombre": "Invitational",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Club"
+  },
+  {
+   "id": "mediterraneo-20271023-xiv-torneo-de-golf-ondacero",
+   "fecha": "2027-10-23",
+   "nombre": "XIV Torneo de Golf Ondacero",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Club"
+  },
+  {
+   "id": "mediterraneo-20271106-xx-torneo-sindrome-down",
+   "fecha": "2027-11-06",
+   "nombre": "XX Torneo Sindrome Down",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Club"
+  },
+  {
+   "id": "mediterraneo-20271120-circuito-mediterraneo-golf",
+   "fecha": "2027-11-20",
+   "nombre": "Circuito Mediterraneo Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito"
+  },
+  {
+   "id": "tornegolf-8880",
+   "fecha": "2027-05-07",
+   "nombre": "Campeonato de España Individual Senior Masculino 2027",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Nacional en la CV"
+  }
+ ],
+ "cambios": [
+  {
+   "id": "tornegolf-8880",
+   "fecha": "2027-05-04",
+   "nombre": "Campeonato Dobles Individual de España Senior",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Club",
+   "cambio": "Cambio de fecha (antes 7 may)"
+  }
+ ],
  "eliminados": [],
  "proximos_14_dias": [
   {
@@ -165,16 +328,6 @@
    "tipo": "Club"
   }
  ],
- "inscripciones_cierran": [
-  {
-   "id": "fgcv-final-liguilla-senior",
-   "fecha": "2026-12-15",
-   "nombre": "Final Liguilla Masculina Senior 2026",
-   "club": "Oliva Nova",
-   "provincia": "Valencia",
-   "tipo": "Federación",
-   "cierre": "2026-12-10"
-  }
- ],
+ "inscripciones_cierran": [],
  "revisar": []
 }

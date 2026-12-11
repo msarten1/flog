@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -86,28 +86,13 @@
    "anadido": "2026-11-08"
   },
   {
-   "id": "aesgolf-naranja-oro",
-   "fecha": "2026-12-09",
-   "fecha_fin": "2026-12-10",
-   "nombre": "Gran Premio Naranja de Oro AESGOLF",
-   "club": "Escorpión",
-   "provincia": "Valencia",
-   "tipo": "Circuito",
-   "modalidad": "",
-   "inscripcion": "Sénior (socios AESGOLF). Inscripción online",
-   "enlace": "https://www.aesgolf.com/aesgolfcalendario/Documentos/14C25341/PRUEBAS%20IMPORTANTES%20CAB%202026.pdf",
-   "fuente": "legacy",
-   "anadido": "2026-11-08"
-  },
-  {
    "id": "mediterraneo-navidad",
    "fecha": "2026-12-11",
    "nombre": "Mediterraneo Winter Series WAGR",
    "club": "Mediterráneo Golf",
    "provincia": "Castellón",
    "tipo": "Circuito",
-   "enlace": "https://open.imaster.golf/es/ccmediterraneo/torneos/",
-   "enlace_inscripcion": "https://open.imaster.golf/es/ccmediterraneo/torneos/",
+   "enlace": "https://mediterraneo.golf/en/calendar/",
    "fuente": "mediterraneo",
    "anadido": "2026-11-08"
   },
@@ -212,7 +197,7 @@
    "tipo": "Federación",
    "modalidad": "Fourball · Match Play",
    "inscripcion": "Inscripción del 25 nov al 10 dic · Senior",
-   "estado_inscripcion": "abierta",
+   "estado_inscripcion": "cerrada",
    "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2724",
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2724",
    "fuente": "golfcv",
@@ -329,8 +314,7 @@
    "club": "Mediterráneo Golf",
    "provincia": "Castellón",
    "tipo": "Club",
-   "enlace": "https://open.imaster.golf/es/ccmediterraneo/torneos/",
-   "enlace_inscripcion": "https://open.imaster.golf/es/ccmediterraneo/torneos/",
+   "enlace": "https://mediterraneo.golf/en/calendar/",
    "fuente": "mediterraneo",
    "anadido": "2026-11-19"
   },
@@ -518,29 +502,40 @@
    "anadido": "2026-12-04"
   },
   {
-   "id": "golfcv-2797",
-   "fecha": "2027-02-20",
-   "nombre": "Pvace 5 Bai y 7c 9 Hoyos",
+   "id": "mediterraneo-20270213-circuito-mediterraneo-golf",
+   "fecha": "2027-02-13",
+   "nombre": "Circuito Mediterraneo Golf",
    "club": "Mediterráneo Golf",
    "provincia": "Castellón",
-   "tipo": "Federación",
+   "tipo": "Circuito",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
+  },
+  {
+   "id": "golfcv-2797",
+   "fecha": "2027-02-20",
+   "nombre": "Pvace 5 Bai y 7c",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito",
    "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-castellon-20-febrero-2027-pvace-5-bai-y-7c-9-hoyos-mediterraneo-golf--10486",
+   "enlace": "https://golfcv.com/torneo_seek/",
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2797",
-   "fuente": "tornegolf",
+   "fuente": "mediterraneo",
    "anadido": "2026-12-04"
   },
   {
    "id": "golfcv-2799",
    "fecha": "2027-02-21",
-   "nombre": "Pvace 6 Bai y 8c 9 Hoyos",
+   "nombre": "Pvace 6 Bai y 8c",
    "club": "Mediterráneo Golf",
    "provincia": "Castellón",
-   "tipo": "Federación",
+   "tipo": "Circuito",
    "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-castellon-21-febrero-2027-pvace-6-bai-y-8c-9-hoyos-mediterraneo-golf--10488",
+   "enlace": "https://golfcv.com/torneo_seek/",
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2799",
-   "fuente": "tornegolf",
+   "fuente": "mediterraneo",
    "anadido": "2026-12-04"
   },
   {
@@ -603,9 +598,9 @@
    "provincia": "Castellón",
    "tipo": "Federación",
    "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-castellon-06-marzo-2027-iv-open-senior-masculino-cv-mediterraneo-golf--10495",
+   "enlace": "https://golfcv.com/torneo_seek/",
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2806",
-   "fuente": "tornegolf",
+   "fuente": "mediterraneo",
    "anadido": "2026-12-04"
   },
   {
@@ -674,6 +669,17 @@
    "anadido": "2026-12-04"
   },
   {
+   "id": "mediterraneo-20270319-swedish-camp-tournament",
+   "fecha": "2027-03-19",
+   "nombre": "Swedish Camp Tournament",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Club",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
+  },
+  {
    "id": "golfcv-2811",
    "fecha": "2027-03-31",
    "nombre": "Pvace Bai 7 - 9 Hoyos",
@@ -739,6 +745,17 @@
    "anadido": "2026-12-04"
   },
   {
+   "id": "mediterraneo-20270403-circuito-acgcv",
+   "fecha": "2027-04-03",
+   "nombre": "Circuito Acgcv",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
+  },
+  {
    "id": "golfcv-2816",
    "fecha": "2027-04-04",
    "nombre": "Circuito Senior CV Caixa Popular",
@@ -763,6 +780,17 @@
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2817",
    "fuente": "tornegolf",
    "anadido": "2026-12-04"
+  },
+  {
+   "id": "mediterraneo-20270410-circuito-mediterraneo-golf",
+   "fecha": "2027-04-10",
+   "nombre": "Circuito Mediterraneo Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
   },
   {
    "id": "rfeg-mid-amateur-fem-2027",
@@ -796,11 +824,11 @@
    "nombre": "Circuito Xiquets 2",
    "club": "Mediterráneo Golf",
    "provincia": "Castellón",
-   "tipo": "Federación",
+   "tipo": "Circuito",
    "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-castellon-17-abril-2027-circuito-xiquets-2-mediterraneo-golf--10509",
+   "enlace": "https://golfcv.com/torneo_seek/",
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2821",
-   "fuente": "tornegolf",
+   "fuente": "mediterraneo",
    "anadido": "2026-12-04"
   },
   {
@@ -856,6 +884,17 @@
    "anadido": "2026-12-04"
   },
   {
+   "id": "mediterraneo-20270424-locos-por-el-golf",
+   "fecha": "2027-04-24",
+   "nombre": "Locos por el Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
+  },
+  {
    "id": "golfcv-2825",
    "fecha": "2027-04-25",
    "nombre": "Circuito Masculino y Femenino 2/4",
@@ -869,6 +908,17 @@
    "anadido": "2026-12-04"
   },
   {
+   "id": "mediterraneo-20270501-xxiii-torneo-cava-de-tirreni",
+   "fecha": "2027-05-01",
+   "nombre": "XXIII Torneo Cava de Tirreni",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Club",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
+  },
+  {
    "id": "golfcv-2826",
    "fecha": "2027-05-04",
    "nombre": "Liguilla Senior Masculina Zona ALC 3DIV 2/5",
@@ -880,6 +930,18 @@
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2826",
    "fuente": "tornegolf",
    "anadido": "2026-12-04"
+  },
+  {
+   "id": "tornegolf-8880",
+   "fecha": "2027-05-04",
+   "nombre": "Campeonato Dobles Individual de España Senior",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Club",
+   "enlace": "https://rfegolf.es/competiciones/inscripciones",
+   "fuente": "mediterraneo",
+   "anadido": "2026-11-16",
+   "cambio": "Cambio de fecha (antes 7 may)"
   },
   {
    "id": "tornegolf-8879",
@@ -918,7 +980,7 @@
    "enlace": "https://www.tornegolf.com/torneos/golf-en-castellon-07-mayo-2027-campeonato-de-espana-individua-mediterraneo--8880",
    "enlace_inscripcion": "https://rfegolf.es/competicion/campeonato-de-espana-individual-senior-masculino-2027",
    "fuente": "tornegolf",
-   "anadido": "2026-11-16"
+   "anadido": "2026-12-11"
   },
   {
    "id": "golfcv-2828",
@@ -1116,6 +1178,17 @@
    "anadido": "2026-12-04"
   },
   {
+   "id": "mediterraneo-20270612-circuito-mediterraneo-golf",
+   "fecha": "2027-06-12",
+   "nombre": "Circuito Mediterraneo Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
+  },
+  {
    "id": "golfcv-2849",
    "fecha": "2027-06-12",
    "nombre": "Circuito Xiquets 3",
@@ -1179,6 +1252,17 @@
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2853",
    "fuente": "tornegolf",
    "anadido": "2026-12-04"
+  },
+  {
+   "id": "mediterraneo-20270625-mediterraneo-golf-championship",
+   "fecha": "2027-06-25",
+   "nombre": "Mediterraneo Golf Championship WAGR 2027",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Club",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
   },
   {
    "id": "golfcv-2855",
@@ -1257,6 +1341,17 @@
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2860",
    "fuente": "tornegolf",
    "anadido": "2026-12-04"
+  },
+  {
+   "id": "mediterraneo-20270710-circuito-mediterraneo-golf",
+   "fecha": "2027-07-10",
+   "nombre": "Circuito Mediterraneo Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
   },
   {
    "id": "golfcv-2863",
@@ -1348,6 +1443,39 @@
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2869",
    "fuente": "tornegolf",
    "anadido": "2026-12-04"
+  },
+  {
+   "id": "mediterraneo-20270731-circuito-mediterraneo-golf",
+   "fecha": "2027-07-31",
+   "nombre": "Circuito Mediterraneo Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
+  },
+  {
+   "id": "mediterraneo-20270814-circuito-summum-golf",
+   "fecha": "2027-08-14",
+   "nombre": "Circuito Summum Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
+  },
+  {
+   "id": "mediterraneo-20270821-circuito-mahou-san-miguel",
+   "fecha": "2027-08-21",
+   "nombre": "Circuito Mahou San Miguel",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
   },
   {
    "id": "golfcv-2871",
@@ -1454,6 +1582,17 @@
    "anadido": "2026-12-04"
   },
   {
+   "id": "mediterraneo-20270918-circuito-mediterraneo-golf",
+   "fecha": "2027-09-18",
+   "nombre": "Circuito Mediterraneo Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
+  },
+  {
    "id": "golfcv-2884",
    "fecha": "2027-09-23",
    "nombre": "Liguilla Senior Masculina Zona ALC 1DIV 8/9 2DIV 6/7",
@@ -1487,9 +1626,9 @@
    "provincia": "Castellón",
    "tipo": "Federación",
    "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-castellon-25-septiembre-2027-copa-levante-memorial-fco-g-mediterraneo-golf--10569",
+   "enlace": "https://golfcv.com/torneo_seek/",
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2885",
-   "fuente": "tornegolf",
+   "fuente": "mediterraneo",
    "anadido": "2026-12-04"
   },
   {
@@ -1504,6 +1643,28 @@
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2888",
    "fuente": "tornegolf",
    "anadido": "2026-12-04"
+  },
+  {
+   "id": "mediterraneo-20271009-circuito-mediterraneo-golf",
+   "fecha": "2027-10-09",
+   "nombre": "Circuito Mediterraneo Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
+  },
+  {
+   "id": "mediterraneo-20271016-invitational",
+   "fecha": "2027-10-16",
+   "nombre": "Invitational",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Club",
+   "enlace": "https://mediterraneo.golf/en/calendar/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
   },
   {
    "id": "golfcv-2889",
@@ -1545,6 +1706,17 @@
    "anadido": "2026-12-04"
   },
   {
+   "id": "mediterraneo-20271023-xiv-torneo-de-golf-ondacero",
+   "fecha": "2027-10-23",
+   "nombre": "XIV Torneo de Golf Ondacero",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Club",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
+  },
+  {
    "id": "golfcv-2892",
    "fecha": "2027-10-26",
    "nombre": "Liguilla Senior Masculina Zona VLC/CS 1DIV 7/9",
@@ -1573,14 +1745,14 @@
   {
    "id": "golfcv-2895",
    "fecha": "2027-10-29",
-   "nombre": "Jugadores No LV Cto Absoluto de la CV (abierta)",
+   "nombre": "Cto Absoluto de la CV",
    "club": "Mediterráneo Golf",
    "provincia": "Castellón",
    "tipo": "Federación",
    "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-castellon-29-octubre-2027-jugadores-no-lv-cto-absoluto-d-mediterraneo-golf--10579",
+   "enlace": "https://golfcv.com/torneo_seek/",
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2895",
-   "fuente": "tornegolf",
+   "fuente": "mediterraneo",
    "anadido": "2026-12-04"
   },
   {
@@ -1610,16 +1782,27 @@
    "anadido": "2026-12-04"
   },
   {
+   "id": "mediterraneo-20271106-xx-torneo-sindrome-down",
+   "fecha": "2027-11-06",
+   "nombre": "XX Torneo Sindrome Down",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Club",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
+  },
+  {
    "id": "golfcv-2898",
    "fecha": "2027-11-07",
    "nombre": "Circuito Senior CV Caixa Popular",
    "club": "Mediterráneo Golf",
    "provincia": "Castellón",
-   "tipo": "Federación",
+   "tipo": "Circuito",
    "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-castellon-07-noviembre-2027-circuito-senior-cv-caixa-popul-mediterraneo-golf--10582",
+   "enlace": "https://golfcv.com/torneo_seek/",
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2898",
-   "fuente": "tornegolf",
+   "fuente": "mediterraneo",
    "anadido": "2026-12-04"
   },
   {
@@ -1647,6 +1830,17 @@
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2900",
    "fuente": "tornegolf",
    "anadido": "2026-12-04"
+  },
+  {
+   "id": "mediterraneo-20271120-circuito-mediterraneo-golf",
+   "fecha": "2027-11-20",
+   "nombre": "Circuito Mediterraneo Golf",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Circuito",
+   "enlace": "https://open.teeone.golf/es/ccmediterraneo/torneos/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-11"
   },
   {
    "id": "golfcv-2901",
