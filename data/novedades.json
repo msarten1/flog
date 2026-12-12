@@ -1,6 +1,21 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-12",
+   "nuevos": [
+    {
+     "id": "mediterraneo-20271210-mediterraneo-winter-series-202",
+     "fecha": "2027-12-10",
+     "nombre": "Mediterraneo Winter Series 2027 WAGR",
+     "club": "Mediterráneo Golf",
+     "provincia": "Castellón",
+     "tipo": "Circuito"
+    }
+   ],
+   "cambios": [],
+   "eliminados": []
+  },
+  {
    "fecha": "2026-12-11",
    "nuevos": [
     {
@@ -999,12 +1014,6 @@
   },
   {
    "fecha": "2026-11-28",
-   "nuevos": [],
-   "cambios": [],
-   "eliminados": []
-  },
-  {
-   "fecha": "2026-11-27",
    "nuevos": [],
    "cambios": [],
    "eliminados": []

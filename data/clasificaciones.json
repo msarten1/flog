@@ -41,6 +41,12 @@
   "motivo": "Liguilla interclubs femenina, competición interna o de categoría senior/femenina, excluida según criterios.",
   "modelo": "gpt-4.1-mini"
  },
+ "mediterraneo-20271210-mediterraneo-winter-series-202": {
+  "incluir": true,
+  "tipo": "Circuito",
+  "motivo": "Es una prueba del circuito amateur Mediterráneo, abierto a jugadores con licencia.",
+  "modelo": "gpt-4.1-mini"
+ },
  "tornegolf-10017": {
   "incluir": true,
   "tipo": "Club",
