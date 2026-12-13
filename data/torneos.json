@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -42,20 +42,6 @@
    "anadido": "2026-11-08"
   },
   {
-   "id": "fgcv-clubes-sin-campo",
-   "fecha": "2026-11-28",
-   "nombre": "Campeonato Clubes Sin Campo CV",
-   "club": "Meliá Villaitana Golf",
-   "provincia": "Alicante",
-   "tipo": "Federación",
-   "modalidad": "Varias modalidades · Stroke Play",
-   "inscripcion": "Inscripción del 27 oct al 23 nov",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2720",
-   "fuente": "golfcv",
-   "anadido": "2026-11-08"
-  },
-  {
    "id": "fgcv-liguilla-senior-vlccs-9",
    "fecha": "2026-12-01",
    "nombre": "Liguilla Senior Masculina Zona VLC/CS 1DIV 2DIV 9/9",
@@ -94,84 +80,6 @@
    "tipo": "Circuito",
    "enlace": "https://mediterraneo.golf/en/calendar/",
    "fuente": "mediterraneo",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "tornegolf-10096",
-   "fecha": "2026-12-12",
-   "nombre": "Final VII Circuito La Finca Resort",
-   "club": "Finca Algorfa",
-   "provincia": "Alicante",
-   "tipo": "Circuito",
-   "modalidad": "Individual Stableford",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-12-diciembre-2026-final-vii-circuito-la-finca-re-finca-algorfa-la-finca--10096",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6afac5ac23d5370df067b99e/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-17"
-  },
-  {
-   "id": "tornegolf-9992",
-   "fecha": "2026-12-12",
-   "nombre": "PRO-AM - 125 Aniversario CAMARA ORIHUELA - XIII Memorial Benéfico ANTONIO PEDRERA SOLER",
-   "club": "Villamartín",
-   "provincia": "Alicante",
-   "tipo": "Club",
-   "modalidad": "Scramble Stableford",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-12-diciembre-2026-pro-am-125-aniversario-camar-villamartin-villamartin--9992",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6ab515345978d28e5a1fa60a/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-16"
-  },
-  {
-   "id": "tornegolf-10127",
-   "fecha": "2026-12-12",
-   "nombre": "XII Torneo de Navidad EGE",
-   "club": "Escuela de Golf de Elche",
-   "provincia": "Alicante",
-   "tipo": "Club",
-   "modalidad": "Individual Stableford",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-12-diciembre-2026-xii-torneo-de-navidad-ege-escuela-elche-el-misteri--10127",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6af485dcd161f2f1b84d4fa6/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-18"
-  },
-  {
-   "id": "tornegolf-9994",
-   "fecha": "2026-12-12",
-   "nombre": "Torneo Navidad",
-   "club": "Real Montealegre",
-   "provincia": "Valencia",
-   "tipo": "Club",
-   "modalidad": "Individual Stableford",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-valencia-12-diciembre-2026-torneo-navidad-real-montealegre-montealegre--9994",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6afc37c4669bd90e39022a72/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-18"
-  },
-  {
-   "id": "tornegolf-10009",
-   "fecha": "2026-12-12",
-   "nombre": "Torneo Noveles",
-   "club": "El Bosque",
-   "provincia": "Valencia",
-   "tipo": "Club",
-   "modalidad": "Individual Stableford",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-valencia-12-diciembre-2026-torneo-noveles-el-bosque-el-bosque--10009",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/69737893d8ad1b97c86f5045/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-16"
-  },
-  {
-   "id": "olivanova-navidad",
-   "fecha": "2026-12-12",
-   "nombre": "Torneo de Navidad Oliva Nova",
-   "club": "Oliva Nova",
-   "provincia": "Valencia",
-   "tipo": "Club",
-   "modalidad": "",
-   "inscripcion": "",
-   "enlace": "https://www.olivanova.com/sport-and-leisure-golf-tournaments",
-   "fuente": "legacy",
    "anadido": "2026-11-08"
   },
   {
