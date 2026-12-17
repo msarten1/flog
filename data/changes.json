@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "nuevos": [],
  "cambios": [],
  "eliminados": [],
@@ -97,6 +97,14 @@
    "fecha": "2026-12-27",
    "nombre": "XV Torneo Pav@ y Uva Embolsada Vinalopo",
    "club": "Font del Llop",
+   "provincia": "Alicante",
+   "tipo": "Club"
+  },
+  {
+   "id": "lascolinas-fin-ano",
+   "fecha": "2026-12-31",
+   "nombre": "Torneo Fin de Año",
+   "club": "Las Colinas Golf & Country Club",
    "provincia": "Alicante",
    "tipo": "Club"
   }

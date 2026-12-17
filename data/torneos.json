@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -25,21 +25,6 @@
   }
  ],
  "torneos": [
-  {
-   "id": "fgcv-liguilla-interclubs-fem-4",
-   "fecha": "2026-12-02",
-   "nombre": "Rec IV Liguilla Interclubs Femenina 4/9",
-   "club": "Meliá Villaitana Golf",
-   "provincia": "Alicante",
-   "tipo": "Federación",
-   "modalidad": "Fourball · Match Play",
-   "inscripcion": "Inscripción del 4 nov al 26 nov",
-   "precio": "40 €",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2776",
-   "fuente": "golfcv",
-   "anadido": "2026-11-08"
-  },
   {
    "id": "fgcv-final-liguilla-senior",
    "fecha": "2026-12-15",
