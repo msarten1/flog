@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -39,32 +39,6 @@
    "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2724",
    "fuente": "golfcv",
    "anadido": "2026-11-08"
-  },
-  {
-   "id": "locos-golf-final",
-   "fecha": "2026-12-17",
-   "nombre": "Final Circuito Locos por el Golf",
-   "club": "El Bosque",
-   "provincia": "Valencia",
-   "tipo": "Circuito",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-valencia-17-diciembre-2026-final-circuito-locos-por-el-go-el-bosque-golf--1123",
-   "enlace_inscripcion": "https://radargolf.es/event/final-circuito-locos-por-el-golf-en-el-bosque-golf-valencia/",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "tornegolf-10225",
-   "fecha": "2026-12-17",
-   "nombre": "Torneo LPG",
-   "club": "El Bosque",
-   "provincia": "Valencia",
-   "tipo": "Club",
-   "modalidad": "Individual Stableford",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-valencia-17-diciembre-2026-torneo-lpg-el-bosque-el-bosque--10225",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/693ad9047b4c3868a273abcd/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-21"
   },
   {
    "id": "fgcv-gala-proam",
