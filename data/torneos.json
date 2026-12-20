@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -39,84 +39,6 @@
    "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2724",
    "fuente": "golfcv",
    "anadido": "2026-11-08"
-  },
-  {
-   "id": "fgcv-gala-proam",
-   "fecha": "2026-12-19",
-   "nombre": "Gala Pro-am FGCV 2026",
-   "club": "La Finca Golf",
-   "provincia": "Alicante",
-   "tipo": "Federación",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-19-diciembre-2026-gala-pro-am-fgcv-2026-campo-de-golf-la-finca--8752",
-   "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2766",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "lasella-navidad",
-   "fecha": "2026-12-19",
-   "nombre": "Torneo de Navidad La Sella",
-   "club": "La Sella Golf",
-   "provincia": "Alicante",
-   "tipo": "Club",
-   "modalidad": "Individual Stableford",
-   "inscripcion": "Socios 20 € / visitantes 80 €. Inscripción en info@lasellagolf.com hasta 24 h antes",
-   "enlace": "https://lasellagolf.com/en/competiciones/torneo-de-navidad-2026",
-   "fuente": "legacy",
-   "anadido": "2026-11-08"
-  },
-  {
-   "id": "tornegolf-10258",
-   "fecha": "2026-12-19",
-   "nombre": "Torneo la Gallina - Navidad en Parejas",
-   "club": "El Plantío",
-   "provincia": "Alicante",
-   "tipo": "Club",
-   "modalidad": "Scramble Stableford",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-19-diciembre-2026-torneo-la-gallina-navidad-en-el-plantio-pares-3--10385",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6b0448019bf25f6176804d0f/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-22"
-  },
-  {
-   "id": "tornegolf-10272",
-   "fecha": "2026-12-19",
-   "nombre": "XVII Torneo Navidad Font del Llop 2026",
-   "club": "Font del Llop",
-   "provincia": "Alicante",
-   "tipo": "Club",
-   "modalidad": "Scramble Stableford",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-19-diciembre-2026-xvii-torneo-navidad-font-del-l-font-del-llop--10272",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6ae6fc4f8f4f6415e0ac88d9/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-22"
-  },
-  {
-   "id": "tornegolf-10260",
-   "fecha": "2026-12-19",
-   "nombre": "Torneo OM Parejas",
-   "club": "Panorámica Golf",
-   "provincia": "Castellón",
-   "tipo": "Club",
-   "modalidad": "Fourball Stableford",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-castellon-19-diciembre-2026-torneo-om-parejas-panoramica-panoramica-club--10260",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6aa97914d2cbd360caa9d6a0/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-22"
-  },
-  {
-   "id": "tornegolf-10271",
-   "fecha": "2026-12-19",
-   "nombre": "Torneo Memorial Alfonso Pinto",
-   "club": "El Bosque",
-   "provincia": "Valencia",
-   "tipo": "Club",
-   "modalidad": "Individual Stableford",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-valencia-19-diciembre-2026-torneo-memorial-alfonso-pinto-el-bosque-el-bosque--10271",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/69737c36d8ad1b97c8e681a3/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-22"
   },
   {
    "id": "mediterraneo-20261220-torneo-navidad",

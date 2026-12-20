@@ -1,6 +1,12 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-20",
+   "nuevos": [],
+   "cambios": [],
+   "eliminados": []
+  },
+  {
    "fecha": "2026-12-19",
    "nuevos": [],
    "cambios": [],
@@ -446,21 +452,6 @@
   {
    "fecha": "2026-12-06",
    "nuevos": [],
-   "cambios": [],
-   "eliminados": []
-  },
-  {
-   "fecha": "2026-12-05",
-   "nuevos": [
-    {
-     "id": "golfcv-2909",
-     "fecha": "2027-12-14",
-     "nombre": "Final Liguilla Masculina Senior 2027",
-     "club": "Bonalba",
-     "provincia": "Alicante",
-     "tipo": "Federación"
-    }
-   ],
    "cambios": [],
    "eliminados": []
   }
