@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -65,19 +65,6 @@
    "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2706",
    "fuente": "golfcv",
    "anadido": "2026-11-16"
-  },
-  {
-   "id": "tornegolf-10284",
-   "fecha": "2026-12-20",
-   "nombre": "Pro-am Felices Fiestas 2026",
-   "club": "RCG Manises",
-   "provincia": "Valencia",
-   "tipo": "Club",
-   "modalidad": "Scramble Stableford",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-valencia-20-diciembre-2026-pro-am-felices-fiestas-2026-rcg-manises-aa--10284",
-   "enlace_inscripcion": "https://www.golfdirecto.com/game/6974dad4920bf1ea8d71ac10/summary",
-   "fuente": "tornegolf",
-   "anadido": "2026-11-22"
   },
   {
    "id": "tornegolf-10347",
@@ -163,11 +150,15 @@
    "club": "El Saler",
    "provincia": "Valencia",
    "tipo": "Federación",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-valencia-23-enero-2027-bienvenida-senior-dia-1-campo-de-golf-parador-el-saler--10476",
+   "modalidad": "Individual · Stroke Play",
+   "inscripcion": "Inscripción del 21 dic al 18 ene · Senior",
+   "precio": "45 €",
+   "estado_inscripcion": "abierta",
+   "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2785",
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2785",
-   "fuente": "tornegolf",
-   "anadido": "2026-12-04"
+   "fuente": "golfcv",
+   "anadido": "2026-12-04",
+   "cambio": "Inscripción abierta"
   },
   {
    "id": "golfcv-2787",
@@ -185,15 +176,20 @@
   {
    "id": "golfcv-2788",
    "fecha": "2027-01-29",
+   "fecha_fin": "2027-01-31",
    "nombre": "Jugadores No LV Campeonato de Alicante (WAGR)",
    "club": "Meliá Villaitana Golf",
    "provincia": "Alicante",
    "tipo": "Federación",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://www.tornegolf.com/torneos/golf-en-alicante-29-enero-2027-jugadores-no-lv-campeonato-de-melia-villaitana-golf--10479",
+   "modalidad": "Individual · Stroke Play",
+   "inscripcion": "Inscripción del 21 dic al 25 ene",
+   "precio": "150 €",
+   "estado_inscripcion": "abierta",
+   "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2788",
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2788",
-   "fuente": "tornegolf",
-   "anadido": "2026-12-04"
+   "fuente": "golfcv",
+   "anadido": "2026-12-04",
+   "cambio": "Inscripción abierta"
   },
   {
    "id": "golfcv-2790",
@@ -1649,6 +1645,17 @@
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2909",
    "fuente": "tornegolf",
    "anadido": "2026-12-05"
+  },
+  {
+   "id": "mediterraneo-20271219-torneo-navidad",
+   "fecha": "2027-12-19",
+   "nombre": "Torneo Navidad",
+   "club": "Mediterráneo Golf",
+   "provincia": "Castellón",
+   "tipo": "Club",
+   "enlace": "https://mediterraneo.golf/en/calendar/",
+   "fuente": "mediterraneo",
+   "anadido": "2026-12-21"
   }
  ]
 }

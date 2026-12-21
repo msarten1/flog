@@ -1,6 +1,40 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-21",
+   "nuevos": [
+    {
+     "id": "mediterraneo-20271219-torneo-navidad",
+     "fecha": "2027-12-19",
+     "nombre": "Torneo Navidad",
+     "club": "Mediterráneo Golf",
+     "provincia": "Castellón",
+     "tipo": "Club"
+    }
+   ],
+   "cambios": [
+    {
+     "id": "golfcv-2785",
+     "fecha": "2027-01-23",
+     "nombre": "Bienvenida Senior Dia 1",
+     "club": "El Saler",
+     "provincia": "Valencia",
+     "tipo": "Federación",
+     "cambio": "Inscripción abierta"
+    },
+    {
+     "id": "golfcv-2788",
+     "fecha": "2027-01-29",
+     "nombre": "Jugadores No LV Campeonato de Alicante (WAGR)",
+     "club": "Meliá Villaitana Golf",
+     "provincia": "Alicante",
+     "tipo": "Federación",
+     "cambio": "Inscripción abierta"
+    }
+   ],
+   "eliminados": []
+  },
+  {
    "fecha": "2026-12-20",
    "nuevos": [],
    "cambios": [],
@@ -445,12 +479,6 @@
   },
   {
    "fecha": "2026-12-07",
-   "nuevos": [],
-   "cambios": [],
-   "eliminados": []
-  },
-  {
-   "fecha": "2026-12-06",
    "nuevos": [],
    "cambios": [],
    "eliminados": []
