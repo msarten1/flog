@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -133,8 +133,7 @@
    "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2786",
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2786",
    "fuente": "golfcv",
-   "anadido": "2026-12-04",
-   "cambio": "Inscripción abierta"
+   "anadido": "2026-12-04"
   },
   {
    "id": "golfcv-2785",
@@ -196,8 +195,7 @@
    "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2790",
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2790",
    "fuente": "golfcv",
-   "anadido": "2026-12-04",
-   "cambio": "Inscripción abierta"
+   "anadido": "2026-12-04"
   },
   {
    "id": "golfcv-2791",
@@ -213,8 +211,7 @@
    "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2791",
    "enlace_inscripcion": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2791",
    "fuente": "golfcv",
-   "anadido": "2026-12-04",
-   "cambio": "Inscripción abierta"
+   "anadido": "2026-12-04"
   },
   {
    "id": "golfcv-2794",
@@ -708,8 +705,7 @@
    "enlace": "https://www.tornegolf.com/torneos/golf-en-castellon-07-mayo-2027-campeonato-de-espana-individua-mediterraneo--8880",
    "enlace_inscripcion": "https://rfegolf.es/competicion/campeonato-de-espana-individual-senior-masculino-2027",
    "fuente": "tornegolf",
-   "anadido": "2026-11-16",
-   "cambio": "Cambio de fecha (antes 4 may)"
+   "anadido": "2026-11-16"
   },
   {
    "id": "tornegolf-8880",

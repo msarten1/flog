@@ -1,6 +1,12 @@
 {
  "dias": [
   {
+   "fecha": "2026-12-23",
+   "nuevos": [],
+   "cambios": [],
+   "eliminados": []
+  },
+  {
    "fecha": "2026-12-22",
    "nuevos": [],
    "cambios": [
@@ -699,12 +705,6 @@
   },
   {
    "fecha": "2026-12-09",
-   "nuevos": [],
-   "cambios": [],
-   "eliminados": []
-  },
-  {
-   "fecha": "2026-12-08",
    "nuevos": [],
    "cambios": [],
    "eliminados": []
