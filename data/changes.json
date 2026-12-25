@@ -1,17 +1,7 @@
 {
- "fecha": "2026-12-24",
+ "fecha": "2026-12-25",
  "nuevos": [],
- "cambios": [
-  {
-   "id": "tornegolf-8880",
-   "fecha": "2027-05-04",
-   "nombre": "Campeonato Dobles Individual de España Senior",
-   "club": "Mediterráneo Golf",
-   "provincia": "Castellón",
-   "tipo": "Club",
-   "cambio": "Cambio de fecha (antes 7 may)"
-  }
- ],
+ "cambios": [],
  "eliminados": [],
  "proximos_14_dias": [
   {
