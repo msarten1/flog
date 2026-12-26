@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-25",
+ "fecha": "2026-12-26",
  "nuevos": [],
  "cambios": [],
  "eliminados": [],
@@ -19,6 +19,22 @@
    "club": "Las Colinas Golf & Country Club",
    "provincia": "Alicante",
    "tipo": "Club"
+  },
+  {
+   "id": "golfcv-2781",
+   "fecha": "2027-01-09",
+   "nombre": "Pvace 3 Bai - 9 Hoyos",
+   "club": "Meliá Villaitana Golf",
+   "provincia": "Alicante",
+   "tipo": "Federación"
+  },
+  {
+   "id": "yoingolf-xi-foressos",
+   "fecha": "2027-01-09",
+   "nombre": "XI Circuito Yoingolf",
+   "club": "Foressos Golf",
+   "provincia": "Valencia",
+   "tipo": "Circuito"
   }
  ],
  "inscripciones_cierran": [],
