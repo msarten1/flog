@@ -7,6 +7,7 @@ import '../../core/theme.dart';
 import '../../models/torneo.dart';
 import '../../services/push_service.dart';
 import '../../state/perfil_state.dart';
+import '../../state/torneos_propios_state.dart';
 import '../../state/torneos_state.dart';
 import '../../widgets/agenda_row.dart';
 import '../../widgets/comunes.dart';
@@ -21,6 +22,9 @@ class HoyPage extends StatelessWidget {
     final s = context.watch<TorneosState>();
     final ps = context.watch<PerfilState>();
     final push = context.watch<PushService>();
+    final propios = context.watch<TorneosPropiosState>();
+    final partidaHoy = propios.deHoy;
+    final invitaciones = propios.invitaciones;
     final tokens = context.flog;
     final text = Theme.of(context).textTheme;
     final p = ps.perfil;
@@ -42,6 +46,34 @@ class HoyPage extends StatelessWidget {
           children: [
             _Cabecera(perfil: p, cargando: s.cargando),
             if (s.sinConexion) const Franja(texto: 'Sin conexión · se muestran los últimos datos guardados'),
+            if (partidaHoy != null)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
+                child: Card(
+                  color: FlogColors.lima,
+                  child: ListTile(
+                    contentPadding: const EdgeInsets.fromLTRB(16, 6, 12, 6),
+                    leading: const Icon(Icons.sports_golf, color: FlogColors.verde900),
+                    title: Text(partidaHoy.nombre, style: text.titleMedium?.copyWith(color: FlogColors.verde900), maxLines: 1, overflow: TextOverflow.ellipsis),
+                    subtitle: Text('Hoy · ${partidaHoy.campo.nombre}', style: text.bodyMedium?.copyWith(color: FlogColors.verde900)),
+                    trailing: const Icon(Icons.chevron_right, color: FlogColors.verde900),
+                    onTap: () => context.push('/partida/${partidaHoy.id}'),
+                  ),
+                ),
+              ),
+            if (invitaciones.isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+                child: Card(
+                  child: ListTile(
+                    leading: const Icon(Icons.mail_outline, color: FlogColors.verde700),
+                    title: Text(invitaciones.length == 1 ? '${invitaciones.first.deNombre} te invita' : '${invitaciones.length} invitaciones'),
+                    subtitle: Text(invitaciones.length == 1 ? invitaciones.first.nombreTorneo : 'A torneos de tus amigos', maxLines: 1, overflow: TextOverflow.ellipsis),
+                    trailing: const Icon(Icons.chevron_right),
+                    onTap: () => context.go('/jugar'),
+                  ),
+                ),
+              ),
             if (s.catalogo == null)
               const Padding(padding: EdgeInsets.all(48), child: Center(child: CircularProgressIndicator()))
             else ...[

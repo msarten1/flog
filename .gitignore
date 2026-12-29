@@ -33,3 +33,7 @@ app/ios/Flutter/ephemeral/
 *service-account*.json
 .env
 dist/
+
+# Emuladores de Firebase y pruebas de reglas
+app/*-debug.log
+app/rules_test/node_modules/
