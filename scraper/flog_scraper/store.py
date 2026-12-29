@@ -142,8 +142,29 @@ def reconciliar(
     resultado: list[Torneo] = []
     cambios = Cambios(fecha=hoy)
 
-    for t in nuevos:
-        prev = _emparejar(t, [a for i, a in enumerate(anteriores) if i not in usados])
+    # 1) Primero, cada captura con el registro de su mismo id. Si no, otra fuente que
+    #    da el mismo torneo con fecha distinta se lo quedaba por parecido y esta
+    #    entraba como nueva con el id repetido.
+    emparejados: dict[int, Torneo] = {}
+    for n, t in enumerate(nuevos):
+        for i, a in enumerate(anteriores):
+            if i not in usados and a.id == t.id:
+                emparejados[n] = a
+                usados.add(i)
+                break
+    # 2) El resto, por enlace o nombre parecido, sin quitarle a nadie su propio id.
+    ids_hoy = {t.id for t in nuevos}
+    for n, t in enumerate(nuevos):
+        if n in emparejados:
+            continue
+        libres = [(i, a) for i, a in enumerate(anteriores) if i not in usados and a.id not in ids_hoy]
+        prev = _emparejar(t, [a for _, a in libres])
+        if prev is not None:
+            emparejados[n] = prev
+            usados.add(next(i for i, a in libres if a is prev))
+
+    for n, t in enumerate(nuevos):
+        prev = emparejados.get(n)
         if prev is None:
             if t.fecha_final < hoy:
                 continue  # descubierto después de jugarse: no se anuncia ni se publica
@@ -151,7 +172,6 @@ def reconciliar(
             resultado.append(t)
             cambios.nuevos.append(_resumen_torneo(t))
             continue
-        usados.add(anteriores.index(prev))
         t.id = prev.id
         t.anadido = prev.anadido or anterior.primera if anterior else hoy
         t.cambio = None
@@ -166,9 +186,13 @@ def reconciliar(
         resultado.append(t)
 
     # Anteriores no encontrados hoy en ninguna fuente.
+    ids = {t.id for t in resultado}
     for i, a in enumerate(anteriores):
         if i in usados:
             continue
+        if a.id in ids:
+            continue  # copia con id repetido (catálogos anteriores al arreglo): fuera sin aviso
+        ids.add(a.id)
         if a.fecha_final < hoy:
             continue  # ya se jugó: lo gestiona la purga de abajo
         if a.id in descartados:
