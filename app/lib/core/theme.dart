@@ -99,13 +99,16 @@ class FlogTokens extends ThemeExtension<FlogTokens> {
 class FlogFonts {
   FlogFonts._();
 
-  static TextStyle titulo({Color? color, double peso = 700, bool suave = true}) => TextStyle(
+  /// [tamano] fija también el eje óptico (opsz): con opsz alto en tamaños
+  /// pequeños las letras salen apretadas y casi se tocan.
+  static TextStyle titulo({Color? color, double tamano = 24, double peso = 700, bool suave = true}) => TextStyle(
         fontFamily: 'Fraunces',
+        fontSize: tamano,
         fontWeight: FontWeight.w700,
         color: color,
         fontVariations: [
           FontVariation('wght', peso),
-          const FontVariation('opsz', 72),
+          FontVariation('opsz', tamano.clamp(9, 144).toDouble()),
           FontVariation('SOFT', suave ? 60 : 0),
           const FontVariation('WONK', 0),
         ],
@@ -143,20 +146,24 @@ class FlogTheme {
     final cuerpo = base
         .apply(fontFamily: 'Inter', bodyColor: tokens.texto, displayColor: tokens.texto)
         .copyWith(
-          titleMedium: base.titleMedium?.copyWith(fontFamily: 'Inter', fontWeight: FontWeight.w600, fontSize: 16, color: tokens.texto),
-          bodyLarge: base.bodyLarge?.copyWith(fontFamily: 'Inter', fontSize: 16, height: 1.45, color: tokens.texto),
-          bodyMedium: base.bodyMedium?.copyWith(fontFamily: 'Inter', fontSize: 14.5, height: 1.4, color: tokens.texto),
-          labelLarge: base.labelLarge?.copyWith(fontFamily: 'Inter', fontWeight: FontWeight.w600, fontSize: 15, color: tokens.texto),
-          labelMedium: base.labelMedium?.copyWith(fontFamily: 'Inter', fontWeight: FontWeight.w600, letterSpacing: 0.2, color: tokens.texto),
-          labelSmall: base.labelSmall?.copyWith(fontFamily: 'Inter', color: tokens.texto),
+          // Inter ya viene espaciada: el tracking de Material (0,25–0,5) la abre de más.
+          titleMedium: base.titleMedium?.copyWith(fontFamily: 'Inter', fontWeight: FontWeight.w600, fontSize: 16, letterSpacing: 0, color: tokens.texto),
+          titleSmall: base.titleSmall?.copyWith(fontFamily: 'Inter', fontWeight: FontWeight.w600, letterSpacing: 0, color: tokens.texto),
+          bodyLarge: base.bodyLarge?.copyWith(fontFamily: 'Inter', fontSize: 16, height: 1.45, letterSpacing: 0, color: tokens.texto),
+          bodyMedium: base.bodyMedium?.copyWith(fontFamily: 'Inter', fontSize: 14.5, height: 1.4, letterSpacing: 0, color: tokens.texto),
+          bodySmall: base.bodySmall?.copyWith(fontFamily: 'Inter', height: 1.35, letterSpacing: 0, color: tokens.texto),
+          labelLarge: base.labelLarge?.copyWith(fontFamily: 'Inter', fontWeight: FontWeight.w600, fontSize: 15, letterSpacing: 0, color: tokens.texto),
+          labelMedium: base.labelMedium?.copyWith(fontFamily: 'Inter', fontWeight: FontWeight.w600, letterSpacing: 0.1, color: tokens.texto),
+          labelSmall: base.labelSmall?.copyWith(fontFamily: 'Inter', letterSpacing: 0.2, color: tokens.texto),
         );
-    final titulos = FlogFonts.titulo(color: tokens.texto);
+    TextStyle titulo(double tamano, double alto, double tracking) =>
+        FlogFonts.titulo(color: tokens.texto, tamano: tamano).copyWith(height: alto, letterSpacing: tracking);
     final textTheme = cuerpo.copyWith(
-      displayLarge: titulos.copyWith(fontSize: 46, height: 1.05, letterSpacing: -1.0),
-      displayMedium: titulos.copyWith(fontSize: 36, height: 1.1, letterSpacing: -0.6),
-      headlineMedium: titulos.copyWith(fontSize: 28, height: 1.15, letterSpacing: -0.4),
-      headlineSmall: titulos.copyWith(fontSize: 24, height: 1.2, letterSpacing: -0.3),
-      titleLarge: titulos.copyWith(fontSize: 21, height: 1.25, letterSpacing: -0.2),
+      displayLarge: titulo(46, 1.12, -0.5),
+      displayMedium: titulo(36, 1.15, -0.3),
+      headlineMedium: titulo(28, 1.2, -0.1),
+      headlineSmall: titulo(24, 1.22, 0),
+      titleLarge: titulo(21, 1.25, 0),
     );
 
     return ThemeData(
@@ -173,7 +180,11 @@ class FlogTheme {
         elevation: 0,
         scrolledUnderElevation: 0,
         centerTitle: false,
-        titleTextStyle: titulos.copyWith(fontSize: 22, color: Colors.white),
+        titleTextStyle: FlogFonts.titulo(tamano: 22, color: Colors.white),
+      ),
+      listTileTheme: ListTileThemeData(
+        titleTextStyle: textTheme.titleMedium,
+        subtitleTextStyle: textTheme.bodyMedium?.copyWith(color: tokens.textoSuave),
       ),
       cardTheme: CardThemeData(
         color: tokens.superficie,

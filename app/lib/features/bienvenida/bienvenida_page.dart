@@ -135,12 +135,15 @@ class _Paso1 extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Image.asset('assets/branding/icon-192.png', width: 200, height: 200),
-            const SizedBox(height: 10),
-            Text('Flog', style: text.displayLarge?.copyWith(color: Colors.white, fontSize: 56)),
+            Image.asset('assets/branding/icon-192.png', width: 180, height: 180),
+            const SizedBox(height: 14),
+            // Altura de línea holgada: con 1.0 la «g» se montaba sobre el subtítulo.
+            Text('Flog', style: FlogFonts.titulo(tamano: 56, color: Colors.white).copyWith(height: 1.2, letterSpacing: -0.6)),
+            const SizedBox(height: 6),
             Text(
               'TORNEOS DE GOLF · COMUNITAT VALENCIANA',
-              style: text.labelSmall?.copyWith(color: FlogColors.lima, letterSpacing: 2, fontWeight: FontWeight.w700),
+              textAlign: TextAlign.center,
+              style: text.labelSmall?.copyWith(color: FlogColors.lima, letterSpacing: 1.4, fontWeight: FontWeight.w700),
             ),
           ],
         ),
@@ -177,16 +180,20 @@ class _Paso2 extends StatelessWidget {
           const SizedBox(height: 10),
           Text('Frecuencia', style: text.labelMedium?.copyWith(color: Colors.white.withValues(alpha: 0.7))),
           const SizedBox(height: 8),
-          Row(
-            children: [
-              Expanded(
-                child: _Opcion(etiqueta: 'Cada día', activa: !push.semanal, onTap: () => push.setSemanal(false), compacta: true),
-              ),
-              const SizedBox(width: 10),
-              Expanded(
-                child: _Opcion(etiqueta: 'Resumen semanal', activa: push.semanal, onTap: () => push.setSemanal(true), compacta: true),
-              ),
-            ],
+          // Misma altura aunque «Resumen semanal» ocupe dos líneas.
+          IntrinsicHeight(
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Expanded(
+                  child: _Opcion(etiqueta: 'Cada día', activa: !push.semanal, onTap: () => push.setSemanal(false), compacta: true),
+                ),
+                const SizedBox(width: 10),
+                Expanded(
+                  child: _Opcion(etiqueta: 'Resumen semanal', activa: push.semanal, onTap: () => push.setSemanal(true), compacta: true),
+                ),
+              ],
+            ),
           ),
         ],
       ),

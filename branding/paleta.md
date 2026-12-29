@@ -21,17 +21,21 @@ Radio de tarjeta 16 px, chips tipo píldora, botones de 52 px de alto.
 
 ## Logo
 
-`logo.svg`: emblema tipo escudo de club: anillo dorado, campo verde con
-degradado, green con textura de siega, bandera lima con pliegue y banda
-dorada con "FLOG" en Fraunces. `icon-foreground.svg` es el escudo sin texto
-para el icono adaptativo de Android (fondo `#0F3D2E`). `wordmark.svg` combina
-escudo y nombre. Para que el texto del SVG use Fraunces al exportar:
-`brew install --cask font-fraunces`.
+`logo.svg`: icono de app (cuadrado redondeado verde profundo) con un green
+con hoyo, una bola de golf y una bandera que es una hoja de calendario
+(cabecera dorada con anillas y cuadrícula de días con el de hoy marcado).
+`icon-foreground.svg` es el mismo dibujo sin fondo para el icono adaptativo de
+Android (fondo `#0F3D2E`). `wordmark.svg` combina icono y nombre. Los tres se
+generan con `python3 branding/generar.py`; para que el texto use Fraunces al
+exportar: `brew install --cask font-fraunces`.
 
 Exportar a PNG (necesita `rsvg-convert`, `brew install librsvg`):
 
 ```bash
 rsvg-convert -w 1024 branding/logo.svg            > branding/export/icon-1024.png
 rsvg-convert -w 1024 branding/icon-foreground.svg > branding/export/icon-foreground-1024.png
-rsvg-convert -w 1200 branding/icon-foreground.svg > branding/export/splash-1200.png
+rsvg-convert -w 1152 branding/icon-foreground.svg > branding/export/splash-1152.png
+rsvg-convert -w 1700 branding/wordmark.svg        > branding/export/wordmark.png
+rsvg-convert -w 192  branding/icon-foreground.svg > app/assets/branding/icon-192.png
+cd app && dart run flutter_launcher_icons && dart run flutter_native_splash:create
 ```
