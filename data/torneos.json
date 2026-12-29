@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -644,7 +644,7 @@
    "anadido": "2026-12-04"
   },
   {
-   "id": "tornegolf-8880",
+   "id": "mediterraneo-20270504-campeonato-dobles-individual-d",
    "fecha": "2027-05-04",
    "nombre": "Campeonato Dobles Individual de España Senior",
    "club": "Mediterráneo Golf",
@@ -652,8 +652,7 @@
    "tipo": "Club",
    "enlace": "https://rfegolf.es/competiciones/inscripciones",
    "fuente": "mediterraneo",
-   "anadido": "2026-11-16",
-   "cambio": "Cambio de fecha (antes 7 may)"
+   "anadido": "2026-12-29"
   },
   {
    "id": "tornegolf-8879",
@@ -692,7 +691,8 @@
    "enlace": "https://www.tornegolf.com/torneos/golf-en-castellon-07-mayo-2027-campeonato-de-espana-individua-mediterraneo--8880",
    "enlace_inscripcion": "https://rfegolf.es/competicion/campeonato-de-espana-individual-senior-masculino-2027",
    "fuente": "tornegolf",
-   "anadido": "2026-12-11"
+   "anadido": "2026-11-16",
+   "cambio": "Cambio de fecha (antes 4 may)"
   },
   {
    "id": "golfcv-2828",
