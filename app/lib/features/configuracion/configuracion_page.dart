@@ -126,7 +126,10 @@ class ConfiguracionPage extends StatelessWidget {
                   Text('Privacidad', style: text.titleMedium),
                   const SizedBox(height: 6),
                   Text(
-                    'Tu perfil y los torneos que marcas se guardan solo en este móvil. Flog no tiene cuentas ni servidores propios: los datos de torneos se descargan de un fichero público y los avisos llegan por Firebase sin identificarte. Al inscribirte, tus datos se escriben únicamente en la web del organizador que tú abres.',
+                    'Tu licencia, tu email y los torneos que marcas se guardan solo en este móvil. El calendario se descarga de un fichero público y los avisos llegan por Firebase sin identificarte. '
+                    'Solo si entras con una cuenta para jugar torneos con amigos, Flog guarda en Firebase (servidores en la UE) tu nombre, club y hándicap, tus amigos, los campos que crees y tus tarjetas; '
+                    'eso lo ven tus amigos y compañeros de torneo, y puedes borrar tu cuenta y tu perfil desde Perfil › Borrar la cuenta. '
+                    'Al inscribirte en un torneo, tus datos se escriben únicamente en la web del organizador que tú abres.',
                     style: text.bodyMedium?.copyWith(color: suave),
                   ),
                 ],

@@ -12,7 +12,20 @@
           "package_name": "com.flog.flog"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "702203612856-9hd92nstqmg0h4r88gomhij8d9tnp2e2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.flog.flog",
+            "certificate_hash": "632b3ddd57497801f7ba9bc1afb555848ee51b1e"
+          }
+        },
+        {
+          "client_id": "702203612856-fgonbbkjphmvvcq428vkpk6hr9m8l0av.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyAJ3Wi7o972-_NT1NKuskXKVMCI4s0FB44"
@@ -20,7 +33,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "702203612856-fgonbbkjphmvvcq428vkpk6hr9m8l0av.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }

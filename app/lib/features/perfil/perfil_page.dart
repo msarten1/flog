@@ -6,10 +6,12 @@ import '../../core/dates.dart';
 import '../../core/theme.dart';
 import '../../models/torneo.dart';
 import '../../state/perfil_state.dart';
+import '../../state/sesion_state.dart';
 import '../../state/torneos_state.dart';
 import '../../widgets/comunes.dart';
 import '../../widgets/buscador_rfeg.dart';
 import '../../widgets/lista_torneos.dart';
+import '../jugar/comunes_jugar.dart';
 
 class PerfilPage extends StatelessWidget {
   const PerfilPage({super.key});
@@ -141,11 +143,13 @@ class PerfilPage extends StatelessWidget {
               child: ListaTorneos(torneos: pasados),
             ),
           ],
+          const _Cuenta(),
           const SizedBox(height: 20),
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 20),
             child: Text(
-              'Tus datos se guardan solo en este móvil. El hándicap se consulta en el buscador público de la RFEG.',
+              'Tu licencia y tu email se guardan solo en este móvil. Si entras con una cuenta, tu nombre, club y hándicap '
+              'los ven tus amigos y compañeros de torneo. El hándicap se consulta en el buscador público de la RFEG.',
               style: text.labelMedium?.copyWith(color: tokens.textoSuave, fontWeight: FontWeight.w500),
             ),
           ),
@@ -241,6 +245,78 @@ class _FormularioPerfilState extends State<_FormularioPerfil> {
           ),
         ],
       ),
+    );
+  }
+}
+
+/// Cuenta para Jugar: amigos, salir y borrar la cuenta.
+class _Cuenta extends StatelessWidget {
+  const _Cuenta();
+
+  Future<void> _borrar(BuildContext context, SesionState s) async {
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (c) => AlertDialog(
+        title: const Text('Borrar la cuenta'),
+        content: const Text('Se borran tu cuenta y tu perfil público. Tus datos de este móvil se conservan.'),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(c, false), child: const Text('Cancelar')),
+          TextButton(onPressed: () => Navigator.pop(c, true), child: const Text('Borrar')),
+        ],
+      ),
+    );
+    if (ok != true) return;
+    try {
+      await s.borrarCuenta();
+    } catch (e) {
+      if (context.mounted) mostrarError(context, e);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final s = context.watch<SesionState>();
+    if (!s.disponible) return const SizedBox.shrink();
+    final u = s.usuario;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        const TituloSeccion('Cuenta'),
+        Card(
+          margin: const EdgeInsets.symmetric(horizontal: 16),
+          child: u == null
+              ? ListTile(
+                  leading: const Icon(Icons.login, color: FlogColors.verde700),
+                  title: const Text('Entrar'),
+                  subtitle: const Text('Para crear torneos y añadir amigos.'),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => context.push('/entrar'),
+                )
+              : Column(
+                  children: [
+                    ListTile(
+                      leading: const Icon(Icons.group_outlined, color: FlogColors.verde700),
+                      title: const Text('Amigos'),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: () => context.push('/amigos'),
+                    ),
+                    const Divider(indent: 56),
+                    ListTile(
+                      leading: const Icon(Icons.logout, color: FlogColors.verde700),
+                      title: const Text('Salir'),
+                      subtitle: Text(u.email ?? s.nombrePublico),
+                      onTap: () => s.salir(),
+                    ),
+                    const Divider(indent: 56),
+                    ListTile(
+                      leading: const Icon(Icons.delete_outline, color: FlogColors.aviso),
+                      title: const Text('Borrar la cuenta'),
+                      onTap: () => _borrar(context, s),
+                    ),
+                  ],
+                ),
+        ),
+      ],
     );
   }
 }

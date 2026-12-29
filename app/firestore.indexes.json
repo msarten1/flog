@@ -1,0 +1,13 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "usuarios",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "buscable", "order": "ASCENDING" },
+        { "fieldPath": "nombreBusqueda", "order": "ASCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}

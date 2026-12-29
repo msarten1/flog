@@ -66,7 +66,49 @@ def test_pipeline_es_idempotente(tmp_path):
 
 
 def _t(id: str, fecha: str, nombre: str, club: str = "El Bosque", **kw) -> Torneo:
-    return Torneo(id=id, fecha=fecha, nombre=nombre, club=club, provincia="Valencia", tipo="Club", fuente="tornegolf", **kw)
+    kw.setdefault("fuente", "tornegolf")
+    return Torneo(id=id, fecha=fecha, nombre=nombre, club=club, provincia="Valencia", tipo="Club", **kw)
+
+
+def test_reconciliar_no_repite_ids_si_dos_fuentes_discrepan_en_la_fecha():
+    # La web del club da el torneo el 4 de mayo y Tornegolf el 7: antes la del club
+    # se quedaba el id de Tornegolf por parecido y Tornegolf entraba con el id repetido.
+    hoy = date(2026, 12, 11)
+    anterior = Catalogo(
+        actualizado="2026-12-10",
+        primera="2026-11-08",
+        torneos=[_t("tornegolf-8880", "2027-05-07", "Campeonato de España Individual Senior", anadido="2026-11-16")],
+    )
+    nuevos = [
+        _t("mediterraneo-1", "2027-05-04", "Campeonato de España Individual Senior", fuente="mediterraneo"),
+        _t("tornegolf-8880", "2027-05-07", "Campeonato de España Individual Senior"),
+    ]
+    cat, cambios = reconciliar(nuevos, anterior, today=hoy)
+    ids = [t.id for t in cat.torneos]
+    assert len(ids) == len(set(ids))
+    por_id = {t.id: t for t in cat.torneos}
+    assert por_id["tornegolf-8880"].fecha == "2027-05-07" and por_id["tornegolf-8880"].cambio is None
+    assert por_id["tornegolf-8880"].anadido == "2026-11-16"
+
+
+def test_reconciliar_limpia_ids_repetidos_de_catalogos_anteriores():
+    hoy = date(2026, 12, 29)
+    anterior = Catalogo(
+        actualizado="2026-12-28",
+        primera="2026-11-08",
+        torneos=[
+            _t("tornegolf-8880", "2027-05-04", "Campeonato de España Individual Senior", fuente="mediterraneo", anadido="2026-11-16"),
+            _t("tornegolf-8880", "2027-05-07", "Campeonato de España Individual Senior", anadido="2026-12-11"),
+        ],
+    )
+    nuevos = [
+        _t("mediterraneo-1", "2027-05-04", "Campeonato de España Individual Senior", fuente="mediterraneo"),
+        _t("tornegolf-8880", "2027-05-07", "Campeonato de España Individual Senior"),
+    ]
+    cat, _ = reconciliar(nuevos, anterior, today=hoy)
+    ids = [t.id for t in cat.torneos]
+    assert len(ids) == len(set(ids))
+    assert {t.id: t.fecha for t in cat.torneos}["tornegolf-8880"] == "2027-05-07"
 
 
 def test_reconciliar_detecta_cambios_y_cancelaciones():

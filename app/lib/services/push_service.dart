@@ -9,6 +9,23 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../core/config.dart';
 import '../firebase_options.dart';
 
+/// Error de la última inicialización de Firebase (null si fue bien).
+String? errorFirebase;
+
+/// Inicializa Firebase una vez, al arrancar. Devuelve false si no está disponible.
+Future<bool> iniciarFirebase() async {
+  try {
+    if (Firebase.apps.isEmpty) {
+      await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+    }
+    return true;
+  } catch (e) {
+    errorFirebase = e.toString();
+    debugPrint('Firebase no inicializado: $e');
+    return false;
+  }
+}
+
 /// Manejador de mensajes en segundo plano (debe ser una función de nivel superior).
 @pragma('vm:entry-point')
 Future<void> flogBackgroundHandler(RemoteMessage message) async {
@@ -54,16 +71,14 @@ class PushService extends ChangeNotifier {
 
     await _initLocal();
 
-    try {
-      await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
-      _configurado = true;
-    } catch (e) {
+    // Firebase se inicializa en main.dart (iniciarFirebase).
+    if (Firebase.apps.isEmpty) {
       _configurado = false;
-      _errorConfig = e.toString();
-      debugPrint('Firebase no inicializado: $e');
+      _errorConfig = errorFirebase ?? 'Firebase no inicializado';
       notifyListeners();
       return;
     }
+    _configurado = true;
 
     FirebaseMessaging.onBackgroundMessage(flogBackgroundHandler);
     final fm = FirebaseMessaging.instance;

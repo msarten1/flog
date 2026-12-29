@@ -1,0 +1,161 @@
+rules_version = '2';
+
+// Reglas de Flog. Solo comprueban permisos y forma de los datos:
+// la lógica (stableford, clasificación) vive en la app (lib/golf).
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function autenticado() { return request.auth != null; }
+    function yo() { return request.auth.uid; }
+    function nuevo() { return request.resource.data; }
+    function soloCambia(campos) {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly(campos);
+    }
+    function texto(v, max) { return v is string && v.size() <= max; }
+    function ruta(col, id) { return /databases/$(database)/documents/$(col)/$(id); }
+
+    function sonAmigos(a, b) {
+      let id = a < b ? a + '_' + b : b + '_' + a;
+      return exists(ruta('amistades', id)) && get(ruta('amistades', id)).data.estado == 'aceptada';
+    }
+
+    // ------------------------------------------------------------ perfiles públicos
+    match /usuarios/{uid} {
+      allow read: if autenticado();
+      allow create, update: if autenticado() && yo() == uid
+        && texto(nuevo().nombre, 80)
+        && texto(nuevo().nombreBusqueda, 80)
+        && texto(nuevo().club, 80)
+        && nuevo().buscable is bool
+        && (nuevo().handicap == null || nuevo().handicap is number);
+      allow delete: if autenticado() && yo() == uid;
+    }
+
+    // ------------------------------------------------------------ amistades (id = uidMenor_uidMayor)
+    match /amistades/{id} {
+      allow read: if autenticado() && yo() in resource.data.miembros;
+      allow create: if autenticado()
+        && nuevo().solicitante == yo()
+        && nuevo().estado == 'pendiente'
+        && nuevo().miembros is list
+        && nuevo().miembros.size() == 2
+        && yo() in nuevo().miembros
+        && nuevo().miembros[0] < nuevo().miembros[1]
+        && id == nuevo().miembros[0] + '_' + nuevo().miembros[1];
+      // Solo quien recibe la solicitud la acepta.
+      allow update: if autenticado()
+        && resource.data.estado == 'pendiente'
+        && yo() in resource.data.miembros
+        && yo() != resource.data.solicitante
+        && soloCambia(['estado'])
+        && nuevo().estado == 'aceptada';
+      allow delete: if autenticado() && yo() in resource.data.miembros;
+    }
+
+    // ------------------------------------------------------------ catálogo de campos
+    function campoValido() {
+      let d = nuevo();
+      return texto(d.nombre, 100) && d.nombre.size() > 0
+        && texto(d.club, 100) && texto(d.provincia, 40)
+        && d.numHoyos in [9, 18]
+        && d.hoyos is list && d.hoyos.size() == d.numHoyos
+        && d.barras is list && d.barras.size() >= 1 && d.barras.size() <= 10;
+    }
+
+    match /campos/{id} {
+      allow read: if autenticado();
+      allow create: if autenticado() && nuevo().creadoPor == yo() && campoValido();
+      allow update: if autenticado() && resource.data.creadoPor == yo() && nuevo().creadoPor == yo() && campoValido();
+      allow delete: if autenticado() && resource.data.creadoPor == yo();
+    }
+
+    // ------------------------------------------------------------ torneos propios
+    match /torneos_propios/{tid} {
+      function esOrganizador() { return resource.data.organizador == yo(); }
+
+      // Entrar o salir uno mismo de "miembros" (y nada más).
+      function soloYoEntroOSalgo() {
+        let antes = resource.data.miembros.toSet();
+        let despues = nuevo().miembros.toSet();
+        return soloCambia(['miembros'])
+          && nuevo().miembros.size() == despues.size()
+          && (despues == antes.union([yo()].toSet()) || despues == antes.difference([yo()].toSet()))
+          && resource.data.organizador in despues;
+      }
+
+      // Los ids son aleatorios: se puede leer uno conociendo su id (por código o invitación).
+      allow get: if autenticado();
+      allow list: if autenticado() && yo() in resource.data.miembros;
+      allow create: if autenticado()
+        && nuevo().organizador == yo()
+        && nuevo().miembros == [yo()]
+        && nuevo().estado == 'abierto'
+        && texto(nuevo().nombre, 100) && nuevo().nombre.size() > 0
+        && nuevo().codigo is string && nuevo().codigo.size() == 6
+        && nuevo().campo is map;
+      allow update: if autenticado() && (
+        (esOrganizador()
+          && nuevo().organizador == resource.data.organizador
+          && nuevo().codigo == resource.data.codigo
+          && nuevo().estado in ['abierto', 'en_juego', 'cerrado'])
+        || (resource.data.estado != 'cerrado' && soloYoEntroOSalgo())
+      );
+      allow delete: if autenticado() && esOrganizador();
+
+      // Jugadores y su tarjeta.
+      match /jugadores/{uid} {
+        function torneo() { return get(ruta('torneos_propios', tid)).data; }
+        function torneoDespues() { return getAfter(ruta('torneos_propios', tid)).data; }
+        function jugadorValido() {
+          return texto(nuevo().nombre, 80)
+            && nuevo().golpes is list && nuevo().golpes.size() <= 18
+            && nuevo().handicapJuego is int
+            && nuevo().categoria in ['cab', 'dam'];
+        }
+
+        allow read: if autenticado();
+        allow create: if autenticado() && yo() == uid
+          && uid in torneoDespues().miembros
+          && torneoDespues().estado != 'cerrado'
+          && jugadorValido();
+        allow update: if autenticado()
+          && (yo() == uid || torneo().organizador == yo())
+          && torneo().estado != 'cerrado'
+          && jugadorValido();
+        allow delete: if autenticado() && (yo() == uid || torneo().organizador == yo());
+      }
+    }
+
+    // ------------------------------------------------------------ códigos para unirse
+    match /codigos/{codigo} {
+      allow get: if autenticado();
+      allow list: if false;
+      allow create: if autenticado()
+        && nuevo().keys().hasOnly(['torneoId'])
+        && getAfter(ruta('torneos_propios', nuevo().torneoId)).data.organizador == yo()
+        && getAfter(ruta('torneos_propios', nuevo().torneoId)).data.codigo == codigo;
+      allow update: if false;
+      allow delete: if autenticado()
+        && get(ruta('torneos_propios', resource.data.torneoId)).data.organizador == yo();
+    }
+
+    // ------------------------------------------------------------ invitaciones (id = torneoId_para)
+    match /invitaciones/{id} {
+      function invitacionValida() {
+        return nuevo().de == yo()
+          && nuevo().estado == 'pendiente'
+          && id == nuevo().torneoId + '_' + nuevo().para
+          && yo() in get(ruta('torneos_propios', nuevo().torneoId)).data.miembros
+          && sonAmigos(yo(), nuevo().para);
+      }
+
+      allow read: if autenticado() && (resource.data.para == yo() || resource.data.de == yo());
+      allow create: if autenticado() && invitacionValida();
+      allow update: if autenticado() && (
+        invitacionValida()
+        || (resource.data.para == yo() && soloCambia(['estado']) && nuevo().estado in ['aceptada', 'rechazada'])
+      );
+      allow delete: if autenticado() && (resource.data.para == yo() || resource.data.de == yo());
+    }
+  }
+}
