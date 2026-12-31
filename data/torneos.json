@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "primera": "2026-11-08",
  "nota": "Torneos amateur de la Comunitat Valenciana (Alicante, Valencia, Castellón). Se excluyen competiciones profesionales, juveniles y las ligas internas de sociedades/socios.",
  "fuentes": [
@@ -25,21 +25,6 @@
   }
  ],
  "torneos": [
-  {
-   "id": "fgcv-final-liguilla-senior",
-   "fecha": "2026-12-15",
-   "fecha_fin": "2026-12-16",
-   "nombre": "Final Liguilla Masculina Senior 2026",
-   "club": "Oliva Nova",
-   "provincia": "Valencia",
-   "tipo": "Federación",
-   "modalidad": "Fourball · Match Play",
-   "inscripcion": "Inscripción del 25 nov al 10 dic · Senior",
-   "estado_inscripcion": "cerrada",
-   "enlace": "https://golfcv.com/torneo_seek/ver-torneo/?torneoid=2724",
-   "fuente": "golfcv",
-   "anadido": "2026-11-08"
-  },
   {
    "id": "golfcv-2706",
    "fecha": "2026-12-20",
