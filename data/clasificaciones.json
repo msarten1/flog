@@ -131,6 +131,12 @@
   "motivo": "Pertenece al circuito amateur 'Fuera de Límites', abierto a jugadores con licencia.",
   "modelo": "gpt-4.1-mini"
  },
+ "tornegolf-11017": {
+  "incluir": true,
+  "tipo": "Club",
+  "motivo": "Torneo abierto de club con inscripción abierta para jugadores con licencia, organizado en Valencia, adecuado para golfistas aficionados.",
+  "modelo": "gpt-4.1-mini"
+ },
  "tornegolf-9064": {
   "incluir": true,
   "tipo": "Club",
